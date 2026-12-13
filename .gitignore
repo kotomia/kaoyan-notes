@@ -1,0 +1,14 @@
+# Obsidian 本地状态
+.obsidian/workspace*.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+
+# 回收站与缓存
+.trash/
+__pycache__/
+*.pyc
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
+desktop.ini

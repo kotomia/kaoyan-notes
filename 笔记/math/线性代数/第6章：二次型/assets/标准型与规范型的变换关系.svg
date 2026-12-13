@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 560" role="img" aria-labelledby="title desc">
+  <title id="title">二次型化为标准型与规范型的路径</title>
+  <desc id="desc">一般二次型可经正交变换或配方法化为只含平方项的标准型，再经变量伸缩化为系数为一、负一或零的规范型。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#475569"/>
+    </marker>
+    <style>
+      .title{font:700 30px "Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#172033}
+      .head{font:700 23px "Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#172033}
+      .math{font:600 20px Consolas,"Times New Roman",serif;fill:#172033}
+      .small{font:500 17px "Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#475569}
+      .box1{fill:#eff6ff;stroke:#2563eb;stroke-width:3}
+      .box2{fill:#f5f3ff;stroke:#7c3aed;stroke-width:3}
+      .box3{fill:#fff7ed;stroke:#ea580c;stroke-width:3}
+      .route{fill:#ffffff;stroke:#94a3b8;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1180" height="560" rx="24" fill="#ffffff"/>
+  <text x="590" y="48" text-anchor="middle" class="title">一般二次型 → 标准型 → 规范型</text>
+
+  <rect x="45" y="185" width="285" height="180" rx="18" class="box1"/>
+  <text x="187" y="225" text-anchor="middle" class="head">一般二次型</text>
+  <text x="187" y="275" text-anchor="middle" class="math">f = x^T A x</text>
+  <text x="187" y="320" text-anchor="middle" class="small">允许出现交叉项 xi xj</text>
+
+  <rect x="448" y="185" width="285" height="180" rx="18" class="box2"/>
+  <text x="590" y="225" text-anchor="middle" class="head">标准型</text>
+  <text x="590" y="275" text-anchor="middle" class="math">d1 y1^2 + ... + dn yn^2</text>
+  <text x="590" y="320" text-anchor="middle" class="small">只含平方项，系数可为任意实数</text>
+
+  <rect x="850" y="185" width="285" height="180" rx="18" class="box3"/>
+  <text x="992" y="225" text-anchor="middle" class="head">规范型</text>
+  <text x="992" y="275" text-anchor="middle" class="math">z1^2 + ... - ... + 0</text>
+  <text x="992" y="320" text-anchor="middle" class="small">非零系数只保留正负号</text>
+
+  <line x1="332" y1="275" x2="445" y2="275" stroke="#475569" stroke-width="4" marker-end="url(#arrow)"/>
+  <line x1="735" y1="275" x2="847" y2="275" stroke="#475569" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <rect x="330" y="76" width="225" height="82" rx="14" class="route"/>
+  <text x="442" y="108" text-anchor="middle" class="head">正交变换</text>
+  <text x="442" y="137" text-anchor="middle" class="small">x = Qy，系数为特征值</text>
+  <line x1="397" y1="159" x2="397" y2="230" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="330" y="397" width="225" height="82" rx="14" class="route"/>
+  <text x="442" y="429" text-anchor="middle" class="head">配方法</text>
+  <text x="442" y="458" text-anchor="middle" class="small">x = Cy，C 可逆</text>
+  <line x1="397" y1="397" x2="397" y2="327" stroke="#475569" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <text x="790" y="235" text-anchor="middle" class="small">变量伸缩</text>
+  <text x="790" y="310" text-anchor="middle" class="small">除去系数绝对值</text>
+  <text x="590" y="525" text-anchor="middle" class="small">正交变换是可逆线性变换的特殊情形；两条路线都在消去交叉项</text>
+</svg>

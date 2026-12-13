@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#19324c" flood-opacity=".12"/></filter>
+  </defs>
+  <rect width="1200" height="650" fill="#f5f9fc"/>
+  <text x="70" y="82" fill="#173b61" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="34" font-weight="700">一个乘积项：每行取一个、每列也只能取一个</text>
+  <text x="70" y="124" fill="#607d96" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21">以四阶行列式的一项为例：选中的位置对应排列 (3, 1, 4, 2)。</text>
+  <rect x="70" y="170" width="590" height="390" rx="22" fill="#ffffff" stroke="#d3e2ef" stroke-width="3" filter="url(#shadow)"/>
+  <text x="290" y="213" fill="#173b61" font-family="Cambria Math, Times New Roman, serif" font-size="30" font-style="italic">D₄</text>
+  <g font-family="Cambria Math, Times New Roman, serif" font-size="25" fill="#294761" text-anchor="middle">
+    <text x="235" y="254">a₁₁</text><text x="340" y="254">a₁₂</text><text x="445" y="254">a₁₃</text><text x="550" y="254">a₁₄</text>
+    <text x="235" y="334">a₂₁</text><text x="340" y="334">a₂₂</text><text x="445" y="334">a₂₃</text><text x="550" y="334">a₂₄</text>
+    <text x="235" y="414">a₃₁</text><text x="340" y="414">a₃₂</text><text x="445" y="414">a₃₃</text><text x="550" y="414">a₃₄</text>
+    <text x="235" y="494">a₄₁</text><text x="340" y="494">a₄₂</text><text x="445" y="494">a₄₃</text><text x="550" y="494">a₄₄</text>
+  </g>
+  <g fill="none" stroke="#b7c9d8" stroke-width="2"><path d="M180 275H600M180 355H600M180 435H600"/><path d="M287 225V515M392 225V515M497 225V515"/></g>
+  <g fill="#f5b93b" stroke="#d99000" stroke-width="3"><rect x="398" y="222" width="94" height="57" rx="10"/><rect x="188" y="302" width="94" height="57" rx="10"/><rect x="503" y="382" width="94" height="57" rx="10"/><rect x="293" y="462" width="94" height="57" rx="10"/></g>
+  <g fill="#fff8df" font-family="Cambria Math, Times New Roman, serif" font-size="25" text-anchor="middle"><text x="445" y="258">a₁₃</text><text x="235" y="338">a₂₁</text><text x="550" y="418">a₃₄</text><text x="340" y="498">a₄₂</text></g>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="600" fill="#59758d" text-anchor="middle"><text x="445" y="300">第 1 行</text><text x="235" y="380">第 2 行</text><text x="550" y="460">第 3 行</text><text x="340" y="540">第 4 行</text></g>
+  <path d="M714 258H765" stroke="#7a9ab5" stroke-width="3"/><path d="M755 248L772 258L755 268" fill="none" stroke="#7a9ab5" stroke-width="3"/>
+  <rect x="790" y="170" width="340" height="390" rx="22" fill="#ffffff" stroke="#d3e2ef" stroke-width="3" filter="url(#shadow)"/>
+  <text x="830" y="230" fill="#173b61" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="700">对应的乘积项</text>
+  <text x="960" y="300" fill="#173b61" font-family="Cambria Math, Times New Roman, serif" font-size="31" text-anchor="middle">a₁₃ a₂₁ a₃₄ a₄₂</text>
+  <line x1="830" y1="330" x2="1090" y2="330" stroke="#d6e4ef" stroke-width="2"/>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" fill="#48677f"><text x="840" y="382">• 4 个因子来自 4 行</text><text x="840" y="428">• 所在列恰好为 3, 1, 4, 2</text><text x="840" y="474">• 4 列互不重复</text><text x="840" y="520">• 正负号由逆序数决定</text></g>
+  <rect x="70" y="592" width="1060" height="38" rx="19" fill="#e8f2f9"/>
+  <text x="600" y="619" fill="#476982" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" text-anchor="middle">若某一行或某一列全为零，则每个乘积项都含零因子，行列式必为零。</text>
+</svg>

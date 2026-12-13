@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="570" viewBox="0 0 700 570" role="img" aria-labelledby="title desc">
+  <title id="title">会面问题的到达时间区域</title>
+  <desc id="desc">甲、乙分别在零至六十分钟内到达。横轴是甲的到达时间，纵轴是乙的到达时间。整个正方形是样本空间，蓝色带状区域由 y=x+20 和 y=x-20 两条边界围成，表示两人到达时间相差不超过二十分钟。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0 L7 3.5 L0 7 Z" fill="#263746"/>
+    </marker>
+  </defs>
+  <rect width="700" height="570" fill="#fbfcfd"/>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, Arial, sans-serif" fill="#263746">
+    <text x="350" y="37" text-anchor="middle" font-size="23" font-weight="600">会面问题：二维样本空间</text>
+    <text x="105" y="79" font-size="17">乙到达时间 y / min</text>
+    <rect x="110" y="100" width="360" height="360" fill="#f1f3f5"/>
+    <path d="M110 460 L230 460 L470 220 L470 100 L350 100 L110 340 Z" fill="#c5e2f3"/>
+    <g stroke="#d7dde3" stroke-width="1">
+      <path d="M230 100 V460 M350 100 V460 M110 220 H470 M110 340 H470"/>
+    </g>
+    <path d="M110 460 L470 100" stroke="#7d9aad" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <path d="M110 340 L350 100 M230 460 L470 220" fill="none" stroke="#286284" stroke-width="2.5"/>
+    <rect x="110" y="100" width="360" height="360" fill="none" stroke="#263746" stroke-width="1.8"/>
+    <path d="M110 460 V90" fill="none" stroke="#263746" stroke-width="1.8" marker-end="url(#arrow)"/>
+    <path d="M110 460 H504" fill="none" stroke="#263746" stroke-width="1.8" marker-end="url(#arrow)"/>
+    <g stroke="#263746" stroke-width="1.5">
+      <path d="M230 460 V467 M350 460 V467 M470 460 V467 M103 340 H110 M103 220 H110 M103 100 H110"/>
+    </g>
+    <g font-size="17">
+      <text x="100" y="483" text-anchor="end">0</text>
+      <text x="230" y="488" text-anchor="middle">20</text>
+      <text x="350" y="488" text-anchor="middle">40</text>
+      <text x="470" y="488" text-anchor="middle">60</text>
+      <text x="94" y="346" text-anchor="end">20</text>
+      <text x="94" y="226" text-anchor="end">40</text>
+      <text x="94" y="106" text-anchor="end">60</text>
+      <text x="300" y="529" text-anchor="middle">甲到达时间 x / min</text>
+    </g>
+    <g font-family="Arial, sans-serif" font-size="18" fill="#194d6c">
+      <text x="219" y="216" text-anchor="middle" transform="rotate(-45 219 216)">y=x+20</text>
+      <text x="368" y="366" text-anchor="middle" transform="rotate(-45 368 366)">y=x-20</text>
+    </g>
+    <text x="313" y="278" text-anchor="middle" font-size="23" font-weight="600">A</text>
+    <text x="313" y="305" text-anchor="middle" font-size="17">可会面</text>
+    <g font-size="17">
+      <rect x="508" y="154" width="17" height="17" fill="#c5e2f3" stroke="#286284" stroke-width="1"/>
+      <text x="538" y="168">相差 &lt;= 20 min</text>
+      <rect x="508" y="197" width="17" height="17" fill="#f1f3f5" stroke="#9ca8b3" stroke-width="1"/>
+      <text x="538" y="211">无法会面</text>
+      <text x="508" y="270" font-family="Arial, sans-serif">0 &lt;= x,y &lt;= 60</text>
+    </g>
+  </g>
+</svg>

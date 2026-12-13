@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" role="img" aria-labelledby="title desc">
+  <title id="title">两个方程组的公共解</title>
+  <desc id="desc">两个相交的圆分别表示方程组 A 和方程组 B 的解集，重叠区域表示公共解。</desc>
+  <defs>
+    <clipPath id="clipA">
+      <circle cx="335" cy="220" r="145"/>
+    </clipPath>
+    <style>
+      .title{font:700 28px "Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#172033}
+      .label{font:600 22px "Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#172033}
+      .small{font:500 18px "Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#44506a}
+      .outline{fill-opacity:.22;stroke-width:4}
+      @media (prefers-color-scheme:dark){
+        .title,.label{fill:#f5f7ff}.small{fill:#d7def2}
+      }
+    </style>
+  </defs>
+  <text x="430" y="43" text-anchor="middle" class="title">公共解 = 两个解集的重叠部分</text>
+  <circle class="outline" cx="335" cy="220" r="145" fill="#60a5fa" stroke="#2563eb"/>
+  <circle class="outline" cx="525" cy="220" r="145" fill="#f59e0b" stroke="#d97706"/>
+  <circle cx="525" cy="220" r="145" fill="#8b5cf6" fill-opacity=".52" clip-path="url(#clipA)"/>
+  <text x="275" y="170" text-anchor="middle" class="label">A 的解集</text>
+  <text x="585" y="170" text-anchor="middle" class="label">B 的解集</text>
+  <text x="430" y="228" text-anchor="middle" class="label">公共解</text>
+  <text x="430" y="258" text-anchor="middle" class="small">同时满足两个方程组</text>
+  <text x="430" y="397" text-anchor="middle" class="small">只落在单个圆内的向量不是公共解</text>
+</svg>

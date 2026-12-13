@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="800" viewBox="0 0 1500 800">
+  <defs>
+    <filter id="shadow" x="-10%" y="-15%" width="120%" height="140%"><feDropShadow dx="0" dy="7" stdDeviation="9" flood-color="#173b5e" flood-opacity="0.10"/></filter>
+    <marker id="gold" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto"><path d="M0 0L14 7L0 14Z" fill="#d89420"/></marker>
+    <marker id="blue" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto"><path d="M0 0L14 7L0 14Z" fill="#3184bf"/></marker>
+    <marker id="green" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto"><path d="M0 0L14 7L0 14Z" fill="#4d9c76"/></marker>
+  </defs>
+  <style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC","Segoe UI",sans-serif;fill:#173a59}.title{font-size:39px;font-weight:700}.subtitle{font-size:22px;fill:#658096}.head{font-size:28px;font-weight:700}.body{font-size:22px;fill:#5d778b}.label{font-size:23px;font-weight:700}.card{fill:#fff;stroke:#d5e3ed;stroke-width:2}.edge{stroke:#5f88a5;stroke-width:3;fill:none}.dash{stroke:#91a9ba;stroke-width:2;stroke-dasharray:8 7}.r1{stroke:#d89420;stroke-width:7}.r2{stroke:#3184bf;stroke-width:7}.r3{stroke:#4d9c76;stroke-width:7}</style>
+  <rect width="1500" height="800" fill="#f5f9fc"/>
+  <text x="70" y="65" class="title">三阶行列式：平行六面体的有向体积</text>
+  <text x="70" y="105" class="subtitle">三行向量从同一原点出发，张成一个平行六面体；绝对值是体积，符号记录空间方向。</text>
+
+  <rect x="65" y="145" width="650" height="575" rx="24" class="card" filter="url(#shadow)"/>
+  <text x="100" y="198" class="head">三个基本方向张成体积</text>
+  <text x="100" y="235" class="body">三个向量不共面时，平行六面体具有非零体积。</text>
+  <g transform="translate(155 635)">
+    <path d="M0 0L310 -40L430 -175L120 -135Z" fill="#dff1fb" fill-opacity=".62" stroke="#5f88a5" stroke-width="3"/>
+    <path d="M0 0L0 -255L310 -295L310 -40M0 -255L120 -390L430 -430L310 -295M120 -135L120 -390M430 -175L430 -430" class="edge"/>
+    <path d="M0 0L120 -135M0 -255L120 -390M310 -40L430 -175M310 -295L430 -430" class="dash"/>
+    <path d="M0 0L310 -40" class="r1" marker-end="url(#gold)"/><path d="M0 0L120 -135" class="r2" marker-end="url(#blue)"/><path d="M0 0L0 -255" class="r3" marker-end="url(#green)"/>
+    <text x="320" y="-29" class="label">第一行向量</text><text x="132" y="-145" class="label">第二行向量</text><text x="15" y="-265" class="label">第三行向量</text>
+  </g>
+
+  <rect x="755" y="145" width="680" height="575" rx="24" class="card" filter="url(#shadow)"/>
+  <text x="790" y="198" class="head">行列式给出“带方向的体积”</text>
+  <rect x="810" y="255" width="570" height="92" rx="18" fill="#eef8f2" stroke="#8cc5a5" stroke-width="2"/>
+  <text x="855" y="294" class="label">绝对值：</text><text x="975" y="294" class="body">平行六面体的普通体积</text>
+  <text x="855" y="329" class="label">正负号：</text><text x="975" y="329" class="body">三行向量排列的空间方向</text>
+  <path d="M850 420H1340" stroke="#d7e4ed" stroke-width="2"/>
+  <circle cx="875" cy="468" r="13" fill="#4d9c76"/><text x="910" y="477" class="label">行列式不为零</text><text x="910" y="515" class="body">三个向量不共面，能够张成三维体积。</text>
+  <circle cx="875" cy="582" r="13" fill="#d06a6a"/><text x="910" y="591" class="label">行列式等于零</text><text x="910" y="629" class="body">三个向量共面，立体退化成平面图形。</text>
+  <rect x="815" y="665" width="560" height="38" rx="19" fill="#eef5fa"/><text x="890" y="692" class="body">二维对应面积，三维对应体积</text>
+</svg>

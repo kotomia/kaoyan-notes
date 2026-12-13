@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 590" role="img" aria-labelledby="title desc">
+  <title id="title">二次型各项系数进入对称矩阵的位置</title>
+  <desc id="desc">平方项系数进入主对角线，交叉项系数平分到关于主对角线对称的两个位置。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#475569"/>
+    </marker>
+    <style>
+      .title{font:700 30px "Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#172033}
+      .head{font:700 22px "Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#172033}
+      .math{font:600 21px Consolas,"Times New Roman",serif;fill:#172033}
+      .small{font:500 18px "Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#475569}
+      .diag{fill:#dbeafe;stroke:#2563eb;stroke-width:2}
+      .cross{fill:#ffedd5;stroke:#ea580c;stroke-width:2}
+      .panel{fill:#ffffff;stroke:#cbd5e1;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1080" height="590" rx="24" fill="#ffffff"/>
+  <text x="540" y="48" text-anchor="middle" class="title">从二次多项式读取唯一的对称矩阵</text>
+
+  <rect x="35" y="80" width="450" height="350" rx="18" class="panel"/>
+  <text x="260" y="118" text-anchor="middle" class="head">三元二次型</text>
+  <text x="65" y="172" class="math">a11 x1^2 + a22 x2^2 + a33 x3^2</text>
+  <text x="65" y="225" class="math">+ b12 x1x2 + b13 x1x3</text>
+  <text x="65" y="278" class="math">+ b23 x2x3</text>
+  <rect x="58" y="142" width="395" height="48" rx="8" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <rect x="58" y="195" width="395" height="101" rx="8" fill="none" stroke="#ea580c" stroke-width="3"/>
+  <text x="260" y="345" text-anchor="middle" class="small">蓝色：平方项　橙色：交叉项</text>
+  <text x="260" y="390" text-anchor="middle" class="small">目标：写成 x^T A x，且 A 为对称矩阵</text>
+
+  <line x1="500" y1="255" x2="568" y2="255" stroke="#475569" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <rect x="590" y="80" width="455" height="350" rx="18" class="panel"/>
+  <text x="817" y="118" text-anchor="middle" class="head">对应的对称矩阵 A</text>
+
+  <rect x="655" y="150" width="105" height="70" class="diag"/>
+  <rect x="760" y="150" width="105" height="70" class="cross"/>
+  <rect x="865" y="150" width="105" height="70" class="cross"/>
+  <rect x="655" y="220" width="105" height="70" class="cross"/>
+  <rect x="760" y="220" width="105" height="70" class="diag"/>
+  <rect x="865" y="220" width="105" height="70" class="cross"/>
+  <rect x="655" y="290" width="105" height="70" class="cross"/>
+  <rect x="760" y="290" width="105" height="70" class="cross"/>
+  <rect x="865" y="290" width="105" height="70" class="diag"/>
+
+  <text x="707" y="193" text-anchor="middle" class="math">a11</text>
+  <text x="812" y="193" text-anchor="middle" class="math">b12/2</text>
+  <text x="917" y="193" text-anchor="middle" class="math">b13/2</text>
+  <text x="707" y="263" text-anchor="middle" class="math">b12/2</text>
+  <text x="812" y="263" text-anchor="middle" class="math">a22</text>
+  <text x="917" y="263" text-anchor="middle" class="math">b23/2</text>
+  <text x="707" y="333" text-anchor="middle" class="math">b13/2</text>
+  <text x="812" y="333" text-anchor="middle" class="math">b23/2</text>
+  <text x="917" y="333" text-anchor="middle" class="math">a33</text>
+
+  <text x="540" y="486" text-anchor="middle" class="head">平方项原样放在主对角线；交叉项系数一分为二，填入两个对称位置</text>
+  <text x="540" y="532" text-anchor="middle" class="small">原因：x^T A x 中 aij xi xj 与 aji xj xi 会合并为 2aij xi xj</text>
+</svg>

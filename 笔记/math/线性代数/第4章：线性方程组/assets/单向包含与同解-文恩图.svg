@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 450" role="img" aria-labelledby="title desc">
+  <title id="title">单向包含与同解方程组</title>
+  <desc id="desc">左图表示 B 的解集包含于 A 的解集，中图表示 A 的解集包含于 B 的解集，右图表示两个解集完全相同。</desc>
+  <defs>
+    <style>
+      .title{font:700 28px "Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#172033}
+      .head{font:700 21px "Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#172033}
+      .label{font:600 18px "Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#172033}
+      .small{font:500 16px "Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#44506a}
+      .panel{fill:none;stroke:#cbd5e1;stroke-width:2}
+      @media (prefers-color-scheme:dark){
+        .title,.head,.label{fill:#f5f7ff}.small{fill:#d7def2}.panel{stroke:#475569}
+      }
+    </style>
+  </defs>
+  <text x="570" y="40" text-anchor="middle" class="title">解集的包含方向与“同解”</text>
+
+  <rect class="panel" x="20" y="65" width="345" height="345" rx="18"/>
+  <text x="192" y="100" text-anchor="middle" class="head">B 的解都满足 A</text>
+  <circle cx="192" cy="245" r="118" fill="#60a5fa" fill-opacity=".24" stroke="#2563eb" stroke-width="4"/>
+  <circle cx="192" cy="260" r="62" fill="#f59e0b" fill-opacity=".38" stroke="#d97706" stroke-width="4"/>
+  <text x="192" y="170" text-anchor="middle" class="label">A 的解集</text>
+  <text x="192" y="267" text-anchor="middle" class="label">B 的解集</text>
+  <text x="192" y="392" text-anchor="middle" class="small">B 的圆完全落在 A 的圆内</text>
+
+  <rect class="panel" x="397" y="65" width="345" height="345" rx="18"/>
+  <text x="569" y="100" text-anchor="middle" class="head">A 的解都满足 B</text>
+  <circle cx="569" cy="245" r="118" fill="#f59e0b" fill-opacity=".24" stroke="#d97706" stroke-width="4"/>
+  <circle cx="569" cy="260" r="62" fill="#60a5fa" fill-opacity=".38" stroke="#2563eb" stroke-width="4"/>
+  <text x="569" y="170" text-anchor="middle" class="label">B 的解集</text>
+  <text x="569" y="267" text-anchor="middle" class="label">A 的解集</text>
+  <text x="569" y="392" text-anchor="middle" class="small">A 的圆完全落在 B 的圆内</text>
+
+  <rect class="panel" x="774" y="65" width="345" height="345" rx="18"/>
+  <text x="946" y="100" text-anchor="middle" class="head">两个方向同时成立</text>
+  <circle cx="946" cy="245" r="118" fill="#8b5cf6" fill-opacity=".28" stroke="#2563eb" stroke-width="8"/>
+  <circle cx="946" cy="245" r="111" fill="none" stroke="#d97706" stroke-width="5"/>
+  <text x="946" y="235" text-anchor="middle" class="label">A 的解集</text>
+  <text x="946" y="267" text-anchor="middle" class="label">B 的解集</text>
+  <text x="946" y="392" text-anchor="middle" class="small">两个圆重合，即两个方程组同解</text>
+</svg>

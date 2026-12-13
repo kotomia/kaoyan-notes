@@ -1,0 +1,178 @@
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage{ctex}
+\usepackage{amsmath,amssymb}
+\usepackage{unicode-math}
+\setCJKmainfont{Microsoft YaHei}
+\setmainfont{TeX Gyre Termes}
+\setmathfont{Latin Modern Math}
+\usetikzlibrary{matrix,positioning,calc,arrows.meta}
+
+\definecolor{canvas}{HTML}{F5F9FC}
+\definecolor{navy}{HTML}{173B61}
+\definecolor{textblue}{HTML}{36536B}
+\definecolor{mutedtext}{HTML}{607D96}
+\definecolor{linegray}{HTML}{D3E2EF}
+\definecolor{cellgray}{HTML}{F4F7F9}
+\definecolor{xblue}{HTML}{2687C8}
+\definecolor{xfill}{HTML}{E7F4FF}
+\definecolor{gold}{HTML}{D99000}
+\definecolor{goldfill}{HTML}{FFF3D5}
+\definecolor{green}{HTML}{27634A}
+\definecolor{greenfill}{HTML}{E6F3ED}
+
+\tikzset{
+  card/.style={draw=linegray,fill=white,line width=.7pt,rounded corners=4mm},
+  cell/.style={draw=linegray,fill=cellgray,line width=.45pt,minimum width=9.4mm,minimum height=8.6mm,inner sep=0pt,font=\small},
+  smallcell/.style={draw=linegray,fill=cellgray,line width=.4pt,minimum width=7.7mm,minimum height=7.3mm,inner sep=0pt,font=\small},
+  xcell/.style={draw=xblue,fill=xfill,line width=.8pt},
+  selected/.style={draw=gold,fill=goldfill,line width=1pt,font=\bfseries\small},
+  label/.style={font=\small,text=mutedtext},
+  body/.style={font=\small,text=textblue,align=left},
+  tinybody/.style={font=\footnotesize,text=textblue,align=left}
+}
+
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \path[use as bounding box] (0,0) rectangle (19,23.2);
+  \fill[canvas] (0,0) rectangle (19,23.2);
+
+  % 标题
+  \node[anchor=west,text=navy,font=\bfseries\fontsize{18}{22}\selectfont]
+    at (.85,22.45) {提取 $x^3$ 项：按“行、列、次数、符号”逐步筛选};
+  \node[anchor=west,text=mutedtext,font=\small]
+    at (.88,21.92) {每个乘积项对应一个列排列；目标是找出所有恰好含三个 $x$ 因子的排列。};
+
+  % 第一层左卡片
+  \draw[card] (.75,14.45) rectangle (9.15,21.35);
+  \node[anchor=west,text=navy,font=\bfseries\large] at (1.15,20.85)
+    {第 1 步：标出所有含 $x$ 的位置};
+  \node[anchor=west,text=mutedtext,font=\footnotesize] at (1.15,20.43)
+    {蓝框表示该元素会为乘积贡献一个 $x$ 因子。};
+
+  \matrix (M0) [matrix of math nodes,row sep=1.2pt,column sep=1.2pt,
+    nodes={cell},anchor=center] at (5.05,17.45) {
+    |[xcell]|x & |[xcell]|x & 1 & |[xcell]|2x \\
+    1 & |[xcell]|x & 2 & -1 \\
+    2 & 1 & |[xcell]|x & 1 \\
+    2 & -1 & 1 & |[xcell]|x \\
+  };
+  \foreach \r in {1,...,4}{
+    \node[label,anchor=east] at ($(M0-\r-1.west)+(-.18,0)$) {第 \r 行};
+  }
+  \foreach \c in {1,...,4}{
+    \node[label,anchor=north] at ($(M0-4-\c.south)+(0,-.16)$) {第 \c 列};
+  }
+  \node[anchor=west,text=textblue,font=\footnotesize] at (1.25,14.88)
+    {次数要求：四个被选元素中，恰有三个来自蓝框，另一个必须是常数。};
+
+  % 第一层右卡片：完整筛选
+  \draw[card] (9.85,14.45) rectangle (18.25,21.35);
+  \node[anchor=west,text=navy,font=\bfseries\large] at (10.25,20.85)
+    {第 2 步：同时满足两条规则};
+  \fill[xblue] (10.45,20.17) circle (1.7mm);
+  \node[body,anchor=west,text width=7.15cm] at (10.78,20.17)
+    {次数规则：四个所选元素中，恰有三个含 $x$。};
+  \fill[gold] (10.45,19.48) circle (1.7mm);
+  \node[body,anchor=west,text width=7.15cm] at (10.78,19.48)
+    {排列规则：每一行、每一列都只能选一个元素。};
+  \draw[linegray,line width=.5pt] (10.25,18.92)--(17.85,18.92);
+
+  \node[anchor=west,text=navy,font=\bfseries\small] at (10.25,18.50)
+    {按“哪一行取常数”穷举：};
+  \node[tinybody,anchor=north west,text width=7.55cm] at (10.28,18.18) {
+    $\bullet$ 第 $2$ 行取常数：仅排列 $2134$ 可行；\\[1.5mm]
+    $\bullet$ 第 $3$ 行取常数：必与第 $3$ 列冲突，无有效排列；\\[1.5mm]
+    $\bullet$ 第 $4$ 行取常数：仅排列 $4231$ 可行；\\[1.5mm]
+    $\bullet$ 第 $1$ 行取常数，或第 $2,3,4$ 行全取 $x$：\\
+    \hspace*{4mm}第 $1$ 行最终仍被迫取 $x$，得到 $x^4$ 项，舍去。
+  };
+
+  % 过渡箭头和图例
+  \draw[-{Latex[length=2.2mm]},xblue,line width=.8pt] (9.50,14.08)--(9.50,13.18);
+  \node[anchor=west,text=mutedtext,font=\footnotesize] at (9.75,13.63)
+    {筛选后只剩两个列排列};
+  \draw[xblue,fill=xfill,line width=.7pt,rounded corners=1mm] (.85,13.22) rectangle (1.28,13.60);
+  \node[anchor=west,text=mutedtext,font=\footnotesize] at (1.42,13.41) {含 $x$ 的位置};
+  \draw[gold,fill=goldfill,line width=.8pt,rounded corners=1mm] (3.25,13.22) rectangle (3.68,13.60);
+  \node[anchor=west,text=mutedtext,font=\footnotesize] at (3.82,13.41) {本排列实际选中的位置};
+
+  % 选法 A 卡片
+  \draw[card] (.75,4.40) rectangle (9.15,12.82);
+  \fill[xfill,rounded corners=4mm] (.75,12.04) rectangle (9.15,12.82);
+  \node[anchor=west,text=navy,font=\bfseries\large] at (1.15,12.40)
+    {选法 A：列排列 $\sigma_A=(2,1,3,4)$};
+
+  \matrix (MA) [matrix of math nodes,row sep=1pt,column sep=1pt,
+    nodes={smallcell},anchor=center] at (3.18,8.80) {
+    |[xcell]|x & |[selected]|x & 1 & |[xcell]|2x \\
+    |[selected]|1 & |[xcell]|x & 2 & -1 \\
+    2 & 1 & |[selected]|x & 1 \\
+    2 & -1 & 1 & |[selected]|x \\
+  };
+  \foreach \r in {1,...,4}{\node[label,anchor=east,font=\footnotesize] at ($(MA-\r-1.west)+(-.12,0)$) {$R_{\r}$};}
+  \foreach \c in {1,...,4}{\node[label,anchor=south,font=\footnotesize] at ($(MA-1-\c.north)+(0,.10)$) {$C_{\c}$};}
+  \draw[-{Latex[length=1.6mm]},gold,line width=1.1pt,opacity=.55]
+    (MA-1-2.center)--(MA-2-1.center)--(MA-3-3.center)--(MA-4-4.center);
+
+  \node[anchor=north west,text=textblue,text width=4.05cm,align=left,font=\small] at (5.00,10.55) {
+    依次选取
+    \[
+      a_{12},\ a_{21},\ a_{33},\ a_{44}.
+    \]
+    乘积为
+    \[
+      x\cdot1\cdot x\cdot x=x^3.
+    \]
+    唯一逆序为 $(2,1)$，故
+    \[
+      \tau(2134)=1,\qquad (-1)^\tau=-1.
+    \]
+  };
+  \node[anchor=west,text=navy,font=\bfseries\large] at (5.00,5.15)
+    {对 $x^3$ 的贡献：$-x^3$};
+
+  % 选法 B 卡片
+  \draw[card] (9.85,4.40) rectangle (18.25,12.82);
+  \fill[goldfill,rounded corners=4mm] (9.85,12.04) rectangle (18.25,12.82);
+  \node[anchor=west,text=navy,font=\bfseries\large] at (10.25,12.40)
+    {选法 B：列排列 $\sigma_B=(4,2,3,1)$};
+
+  \matrix (MB) [matrix of math nodes,row sep=1pt,column sep=1pt,
+    nodes={smallcell},anchor=center] at (12.28,8.80) {
+    |[xcell]|x & |[xcell]|x & 1 & |[selected]|2x \\
+    1 & |[selected]|x & 2 & -1 \\
+    2 & 1 & |[selected]|x & 1 \\
+    |[selected]|2 & -1 & 1 & |[xcell]|x \\
+  };
+  \foreach \r in {1,...,4}{\node[label,anchor=east,font=\footnotesize] at ($(MB-\r-1.west)+(-.12,0)$) {$R_{\r}$};}
+  \foreach \c in {1,...,4}{\node[label,anchor=south,font=\footnotesize] at ($(MB-1-\c.north)+(0,.10)$) {$C_{\c}$};}
+  \draw[-{Latex[length=1.6mm]},gold,line width=1.1pt,opacity=.55]
+    (MB-1-4.center)--(MB-2-2.center)--(MB-3-3.center)--(MB-4-1.center);
+
+  \node[anchor=north west,text=textblue,text width=4.05cm,align=left,font=\small] at (14.10,10.55) {
+    依次选取
+    \[
+      a_{14},\ a_{22},\ a_{33},\ a_{41}.
+    \]
+    乘积为
+    \[
+      (2x)\cdot x\cdot x\cdot2=4x^3.
+    \]
+    逆序数为 $5$，故
+    \[
+      \tau(4231)=5,\qquad (-1)^\tau=-1.
+    \]
+  };
+  \node[anchor=west,text=navy,font=\bfseries\large] at (14.10,5.15)
+    {对 $x^3$ 的贡献：$-4x^3$};
+
+  % 结论
+  \draw[draw=green!35,fill=greenfill,line width=.7pt,rounded corners=4mm]
+    (.75,1.15) rectangle (18.25,3.70);
+  \node[anchor=center,text=green,font=\bfseries\fontsize{15}{19}\selectfont]
+    at (9.50,2.82) {$[x^3]f(x)=-1-4=-5$};
+  \node[anchor=center,text=green,font=\bfseries\large]
+    at (9.50,1.90) {因此 $f(x)$ 的 $x^3$ 项系数为 $\boxed{-5}$。};
+
+\end{tikzpicture}
+\end{document}
