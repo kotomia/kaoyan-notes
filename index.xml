@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>考研笔记</title>
+      <link>https://kotomia.github.io/kaoyan-notes</link>
+      <description>最近的10条笔记 on 考研笔记</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>考研数学一 · 政治笔记</title>
+    <link>https://kotomia.github.io/kaoyan-notes/</link>
+    <guid>https://kotomia.github.io/kaoyan-notes/</guid>
+    <description><![CDATA[ 考研数学一 · 政治笔记 这是一份能直接在网页上读的考研笔记 数学一：高等数学 86 篇 · 线性代数 43 篇 · 概率论与数理统计 29 篇 政治：毛中特 16 篇 · 史纲 19 篇 · 思道法 15 篇 · 习思想 24 篇（马原待补） 共 232 篇，约 14.7 万行，近 9000 个 LaTeX 公式。右上角可以搜索，按 Ctrl/⌘ + K。 从哪儿开始 [[索引|全部笔记索引]] —— 232 篇按章节排好，不知道看哪篇就从这里点 数学一：高等数学 · 线性代数 · 概率论与数理统计 政治：毛中特 · 史纲 · 思道法 · 习思想 怎么读这份笔记 三个约定 每篇开头都有一段 ... ]]></description>
+    <pubDate>Sun, 13 Dec 2026 10:09:52 GMT</pubDate>
+  </item><item>
+    <title>索引</title>
+    <link>https://kotomia.github.io/kaoyan-notes/%E7%B4%A2%E5%BC%95</link>
+    <guid>https://kotomia.github.io/kaoyan-notes/%E7%B4%A2%E5%BC%95</guid>
+    <description><![CDATA[ 索引 用法 先用本页建立章节地图，再进具体笔记。Obsidian 中 Ctrl/Cmd + O 直接搜标题更快。 数学一 数学一 · 高等数学 第0章：预备知识（2 篇） 三角函数恒等变换 · 数列递推关系式 第1章：极限与连续（8 篇） 1. 函数 · 2. ]]></description>
+    <pubDate>Sun, 13 Dec 2026 10:08:08 GMT</pubDate>
+  </item><item>
+    <title>微分</title>
+    <link>https://kotomia.github.io/kaoyan-notes/%E7%AC%94%E8%AE%B0/math/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6/%E7%AC%AC2%E7%AB%A0%EF%BC%9A%E4%B8%80%E5%85%83%E5%BE%AE%E5%88%86%E5%AD%A6%E7%9A%84%E6%A6%82%E5%BF%B5/%E5%BE%AE%E5%88%86</link>
+    <guid>https://kotomia.github.io/kaoyan-notes/%E7%AC%94%E8%AE%B0/math/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6/%E7%AC%AC2%E7%AB%A0%EF%BC%9A%E4%B8%80%E5%85%83%E5%BE%AE%E5%88%86%E5%AD%A6%E7%9A%84%E6%A6%82%E5%BF%B5/%E5%BE%AE%E5%88%86</guid>
+    <description><![CDATA[ 微分的概念 —— 一元函数可微 ⇔ 可导 定位 一元微分学的基石概念，将「增量」与「线性近似」建立桥梁，是考研数学一的概念辨析高频点，常与可导性判定、复合函数求导、隐函数微分联合命题。选择题和填空题均有出现。 学习目标 理解微分的定义（\Delta y = A\Delta x + o(\Delta x)）及其与导数的等价关系 掌握可微的标准化判别步骤（写增量 → 写线性增量 → 作极限） 理解微分的几何意义（切线近似代替曲线）及 dx = \Delta x 的本质含义 熟练运用 dy = f&#039;(x)dx 解决复合函数及隐函数的微分计算 通过典型例题（例 3.10–3.11）巩固「线性... ]]></description>
+    <pubDate>Sun, 13 Dec 2026 10:08:03 GMT</pubDate>
+  </item><item>
+    <title>导数的性质</title>
+    <link>https://kotomia.github.io/kaoyan-notes/%E7%AC%94%E8%AE%B0/math/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6/%E7%AC%AC2%E7%AB%A0%EF%BC%9A%E4%B8%80%E5%85%83%E5%BE%AE%E5%88%86%E5%AD%A6%E7%9A%84%E6%A6%82%E5%BF%B5/%E5%AF%BC%E6%95%B0%E7%9A%84%E6%80%A7%E8%B4%A8</link>
+    <guid>https://kotomia.github.io/kaoyan-notes/%E7%AC%94%E8%AE%B0/math/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6/%E7%AC%AC2%E7%AB%A0%EF%BC%9A%E4%B8%80%E5%85%83%E5%BE%AE%E5%88%86%E5%AD%A6%E7%9A%84%E6%A6%82%E5%BF%B5/%E5%AF%BC%E6%95%B0%E7%9A%84%E6%80%A7%E8%B4%A8</guid>
+    <description><![CDATA[ 一、导数的几何意义 1.1 导数的几何定义 核心定义 函数 y=f(x) 在点 x_0 处的导数值 f&#039;(x_0)，就是曲线 y=f(x) 在点 (x_0,\,y_0)（其中 y_0=f(x_0)）处切线的斜率 k： \boxed{k = f&#039;(x_0)} 来源推导： 在曲线上取点 P(x_0,f(x_0)) 和邻近点 Q(x_0+\Delta x,\,f(x_0+\Delta x))。割线 PQ 的斜率为： k_{\text{割线}} = \frac{f(x_0+\Delta x)-f(x_0)}{\Delta x} 当 \Delta x\to0 时，Q 沿曲线无限趋近于... ]]></description>
+    <pubDate>Sun, 13 Dec 2026 10:08:02 GMT</pubDate>
+  </item><item>
+    <title>思道法 材料分析题模板与真题（第37题）</title>
+    <link>https://kotomia.github.io/kaoyan-notes/%E7%AC%94%E8%AE%B0/%E6%94%BF%E6%B2%BB/%E6%80%9D%E9%81%93%E6%B3%95/%E6%80%9D%E9%81%93%E6%B3%95-%E6%9D%90%E6%96%99%E9%A2%98%E6%A8%A1%E6%9D%BF</link>
+    <guid>https://kotomia.github.io/kaoyan-notes/%E7%AC%94%E8%AE%B0/%E6%94%BF%E6%B2%BB/%E6%80%9D%E9%81%93%E6%B3%95/%E6%80%9D%E9%81%93%E6%B3%95-%E6%9D%90%E6%96%99%E9%A2%98%E6%A8%A1%E6%9D%BF</guid>
+    <description><![CDATA[  提要 思道法（思修）第37题：一个模板配一个真题，模板段落已融入参考答案（答案即考场写法）。对应笔记 导论、第1章—第6章。材料原文未录（网上只得设问），凭设问对照背。 思道法 材料分析题模板（第37题） 一、命题规律 规律 题号固定 37 题，两问，分值 6+4 或 5+5。 第一问多原理说明（为什么/如何理解），第二问多启示 / 青年担当。 考点集中前四章：人生价值、理想信念、中国精神、核心价值观、道德；法治只考宏观法治精神与法律作用（2015、2019），不考具体法条。 材料人物必为模范人物/时代楷模，答题 = 模板段落 + 知识点 + 人物事迹。 年份材料主题考点对应模板2015十八... ]]></description>
+    <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+  </item><item>
+    <title>4.3 公共解与同解方程组</title>
+    <link>https://kotomia.github.io/kaoyan-notes/%E7%AC%94%E8%AE%B0/math/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/%E7%AC%AC4%E7%AB%A0%EF%BC%9A%E7%BA%BF%E6%80%A7%E6%96%B9%E7%A8%8B%E7%BB%84/4.3-%E5%85%AC%E5%85%B1%E8%A7%A3%E4%B8%8E%E5%90%8C%E8%A7%A3%E6%96%B9%E7%A8%8B%E7%BB%84</link>
+    <guid>https://kotomia.github.io/kaoyan-notes/%E7%AC%94%E8%AE%B0/math/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/%E7%AC%AC4%E7%AB%A0%EF%BC%9A%E7%BA%BF%E6%80%A7%E6%96%B9%E7%A8%8B%E7%BB%84/4.3-%E5%85%AC%E5%85%B1%E8%A7%A3%E4%B8%8E%E5%90%8C%E8%A7%A3%E6%96%B9%E7%A8%8B%E7%BB%84</guid>
+    <description><![CDATA[ 4.3 公共解与同解方程组 定位 公共解要求一个向量同时满足两个方程组，对应两个解集的交集；“一个方程组的解都是另一个方程组的解”对应解集的单向包含；同解则要求两个解集完全相等。 这三类问题最终都落在两件事上： 把两个方程组纵向拼接，直接描述“同时满足”； 把解集关系翻译成行向量组的线性表示关系，再用秩判断。 一、公共解问题 1.1 公共解就是两个解集的交集 设两个齐次线性方程组为 A\boldsymbol{x}=\boldsymbol{0}, \qquad B\boldsymbol{x}=\boldsymbol{0}, 其中 A,B 的列数相同，均为未知数个数 n。分别记它们的解集为 \be... ]]></description>
+    <pubDate>Wed, 25 Nov 2026 16:00:00 GMT</pubDate>
+  </item><item>
+    <title>史纲材料分析题背诵点（第36题）</title>
+    <link>https://kotomia.github.io/kaoyan-notes/%E7%AC%94%E8%AE%B0/%E6%94%BF%E6%B2%BB/%E5%8F%B2%E7%BA%B2/%E5%8F%B2%E7%BA%B2%E6%9D%90%E6%96%99%E9%A2%98%E8%83%8C%E8%AF%B5%E7%82%B9</link>
+    <guid>https://kotomia.github.io/kaoyan-notes/%E7%AC%94%E8%AE%B0/%E6%94%BF%E6%B2%BB/%E5%8F%B2%E7%BA%B2/%E5%8F%B2%E7%BA%B2%E6%9D%90%E6%96%99%E9%A2%98%E8%83%8C%E8%AF%B5%E7%82%B9</guid>
+    <description><![CDATA[  提要 史纲材料分析题（第 36 题，10 分）导航页。原则：本文只放解题思路 + 命题规律 + 真题范式 + 章节链接，具体背诵点一律双向链接到分章笔记对应小节，不重复贴正文。 史纲材料分析题背诵点 一、解题思路（三步） 读题：定位关键词（考点）和角度。 读材料：圈定可用信息——材料涉及的著作、会议、领导人讲话等。 组织答案：材料总结（概括材料或可用信息）+ 结合理论。 答题通则（两手） 与我党相关的意义 → 必升级：写完事件本身意义，向前接到”社会主义革命、建立社会主义制度、改革开放、新时代、民族复兴”——用提供前提、奠定基础、开辟道路收口。 与我党无关的（农民阶级、地主阶级、资产阶级的旧... ]]></description>
+    <pubDate>Sun, 22 Nov 2026 16:00:00 GMT</pubDate>
+  </item><item>
+    <title>毛中特·习思想 材料分析题背诵点（第35题）</title>
+    <link>https://kotomia.github.io/kaoyan-notes/%E7%AC%94%E8%AE%B0/%E6%94%BF%E6%B2%BB/%E6%AF%9B%E4%B8%AD%E7%89%B9/%E6%AF%9B%E4%B8%AD%E7%89%B9%E4%B9%A0-%E6%9D%90%E6%96%99%E9%A2%98%E8%83%8C%E8%AF%B5%E7%82%B9</link>
+    <guid>https://kotomia.github.io/kaoyan-notes/%E7%AC%94%E8%AE%B0/%E6%94%BF%E6%B2%BB/%E6%AF%9B%E4%B8%AD%E7%89%B9/%E6%AF%9B%E4%B8%AD%E7%89%B9%E4%B9%A0-%E6%9D%90%E6%96%99%E9%A2%98%E8%83%8C%E8%AF%B5%E7%82%B9</guid>
+    <description><![CDATA[ 毛中特·习思想 材料分析题背诵点 一、解题思路 读题：定位角度和关键词（考点）。 读材料：圈定可用信息。 组织答案：总—分—总 总：引入考点。 分：分解论述（原理 + 材料）——背诵原理 or 套用模板。 总：正能量（升级到中国式现代化、民族复兴，收口表态）。 二、角度与模板 （一）原因（依据）、意义类与模板 原因（依据）答题模板：现实 → 历史 → 理论 一、现实（实践）依据 国际（世情）：百年未有之大变局、新一轮科技革命和产业变革，世界进入新的动荡变革期，单边主义、保护主义抬头，经济全球化遭遇逆流，国际格局和秩序深度调整，国际形势充满不稳定性不确定性。 国内（国情）：中华民族伟大复兴战略全... ]]></description>
+    <pubDate>Sun, 22 Nov 2026 16:00:00 GMT</pubDate>
+  </item><item>
+    <title>第6章 中华民族的抗日战争 背诵填空</title>
+    <link>https://kotomia.github.io/kaoyan-notes/%E7%AC%94%E8%AE%B0/%E6%94%BF%E6%B2%BB/%E5%8F%B2%E7%BA%B2/%E7%AC%AC6%E7%AB%A0-%E8%83%8C%E8%AF%B5%E5%A1%AB%E7%A9%BA</link>
+    <guid>https://kotomia.github.io/kaoyan-notes/%E7%AC%94%E8%AE%B0/%E6%94%BF%E6%B2%BB/%E5%8F%B2%E7%BA%B2/%E7%AC%AC6%E7%AB%A0-%E8%83%8C%E8%AF%B5%E5%A1%AB%E7%A9%BA</guid>
+    <description><![CDATA[  提要 史纲第6章背诵版（日本侵华→武装抗日旗帜→救亡运动→统一战线政策→全国性抗战→正面战场→中流砥柱→抗日战争胜利）。对应详细笔记 第6章；看板 00-复习看板。原因四点（§18）必背；地位/意义（§19）了解即可。 第6章 背诵填空 艾宾浩斯排程 2026-11-19 → 11-21 → 11-25 → 12-02 → 12-17 → 01-16 背完改 frontmatter：review_stage +1，last_review = 今天，next_review = 今天 + 下个间隔。 1. ]]></description>
+    <pubDate>Tue, 17 Nov 2026 16:00:00 GMT</pubDate>
+  </item><item>
+    <title>第6章 中华民族的抗日战争</title>
+    <link>https://kotomia.github.io/kaoyan-notes/%E7%AC%94%E8%AE%B0/%E6%94%BF%E6%B2%BB/%E5%8F%B2%E7%BA%B2/%E7%AC%AC6%E7%AB%A0</link>
+    <guid>https://kotomia.github.io/kaoyan-notes/%E7%AC%94%E8%AE%B0/%E6%94%BF%E6%B2%BB/%E5%8F%B2%E7%BA%B2/%E7%AC%AC6%E7%AB%A0</guid>
+    <description><![CDATA[  提要 史纲第6章详细笔记。核心：日本侵华进程与罪行、中共举起武装抗日旗帜、抗日救亡运动、抗日民族统一战线政策的建立（一二·九→八一宣言→瓦窑堡→逼蒋抗日→西安事变）、全国性抗战与第二次国共合作、正面战场（战略防御/战略相持）、中流砥柱（全面抗战路线/持久战/敌后战场游击战/统一战线方针/根据地建设/马克思主义中国化/新民主主义理论/整风运动/中共七大）、抗日战争胜利（胜利进程/世界反法西斯地位/原因/意义）。 第6章 中华民族的抗日战争 第一节 日本发动灭亡中国的侵略战争 1. ]]></description>
+    <pubDate>Tue, 17 Nov 2026 16:00:00 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>

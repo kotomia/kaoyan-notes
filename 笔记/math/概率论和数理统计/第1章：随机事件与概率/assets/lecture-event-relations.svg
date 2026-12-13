@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1330" viewBox="0 0 1000 1330" role="img" aria-labelledby="title desc">
+  <title id="title">事件关系与运算的七组韦恩图</title>
+  <desc id="desc">两列四行布局。七个面板依次表示 A 包含于 B、A 与 B 相等、并事件、交事件、互不相容、A 的补集和 A 减 B；最后一个面板说明颜色及互不相容与对立的差别。每个矩形表示样本空间。蓝色只表示需要选取的事件区域。</desc>
+  <defs>
+    <style>
+      text { font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #253b50; }
+      .heading { font-size: 30px; font-weight: 700; }
+      .subtitle { font-size: 18px; fill: #50677b; }
+      .panel { fill: #ffffff; stroke: #d3dfe9; stroke-width: 1.5; }
+      .panel-title { font-size: 23px; font-weight: 600; }
+      .space { fill: #ffffff; stroke: #6b8092; stroke-width: 2; }
+      .outline { fill: none; stroke: #354f65; stroke-width: 2.5; }
+      .region { fill: #afd3ee; }
+      .label { font-size: 25px; font-weight: 600; }
+      .space-label { font-size: 14px; fill: #50677b; }
+      .caption { font-size: 17px; fill: #415b71; }
+      .legend { font-size: 19px; fill: #415b71; }
+    </style>
+    <clipPath id="inside-b" clipPathUnits="userSpaceOnUse">
+      <circle cx="275" cy="150" r="60"/>
+    </clipPath>
+    <mask id="outside-a" maskUnits="userSpaceOnUse" x="0" y="0" width="460" height="280">
+      <rect x="0" y="0" width="460" height="280" fill="white"/>
+      <circle cx="230" cy="150" r="60" fill="black"/>
+    </mask>
+    <mask id="without-b" maskUnits="userSpaceOnUse" x="0" y="0" width="460" height="280">
+      <rect x="0" y="0" width="460" height="280" fill="white"/>
+      <circle cx="275" cy="150" r="60" fill="black"/>
+    </mask>
+  </defs>
+
+  <rect width="1000" height="1330" fill="#f3f7fa"/>
+  <text x="500" y="46" text-anchor="middle" class="heading">事件关系与运算</text>
+  <text x="500" y="77" text-anchor="middle" class="subtitle">矩形表示样本空间；蓝色表示所选事件区域</text>
+
+  <g transform="translate(30 100)">
+    <rect width="460" height="280" rx="12" class="panel"/>
+    <text x="24" y="36" class="panel-title">包含：A 发生必有 B 发生</text>
+    <rect x="40" y="58" width="380" height="172" class="space"/>
+    <text x="408" y="79" text-anchor="end" class="space-label">样本空间</text>
+    <ellipse cx="230" cy="150" rx="95" ry="65" class="outline"/>
+    <circle cx="208" cy="150" r="37" class="outline"/>
+    <text x="208" y="159" text-anchor="middle" class="label">A</text>
+    <text x="281" y="160" text-anchor="middle" class="label">B</text>
+    <text x="230" y="260" text-anchor="middle" class="caption">A 的每个结果都在 B 中</text>
+  </g>
+
+  <g transform="translate(510 100)">
+    <rect width="460" height="280" rx="12" class="panel"/>
+    <text x="24" y="36" class="panel-title">相等：A 与 B 是同一事件</text>
+    <rect x="40" y="58" width="380" height="172" class="space"/>
+    <text x="408" y="79" text-anchor="end" class="space-label">样本空间</text>
+    <circle cx="230" cy="150" r="63" class="outline"/>
+    <text x="230" y="159" text-anchor="middle" class="label">A = B</text>
+    <text x="230" y="260" text-anchor="middle" class="caption">两个事件包含完全相同的结果</text>
+  </g>
+
+  <g transform="translate(30 400)">
+    <rect width="460" height="280" rx="12" class="panel"/>
+    <text x="24" y="36" class="panel-title">并：A、B 至少一个发生</text>
+    <rect x="40" y="58" width="380" height="172" class="space"/>
+    <text x="408" y="79" text-anchor="end" class="space-label">样本空间</text>
+    <circle cx="185" cy="150" r="60" class="region"/>
+    <circle cx="275" cy="150" r="60" class="region"/>
+    <circle cx="185" cy="150" r="60" class="outline"/>
+    <circle cx="275" cy="150" r="60" class="outline"/>
+    <text x="161" y="159" text-anchor="middle" class="label">A</text>
+    <text x="299" y="159" text-anchor="middle" class="label">B</text>
+    <text x="230" y="260" text-anchor="middle" class="caption">两部分全部选取，重叠部分只计一次</text>
+  </g>
+
+  <g transform="translate(510 400)">
+    <rect width="460" height="280" rx="12" class="panel"/>
+    <text x="24" y="36" class="panel-title">交：A、B 同时发生</text>
+    <rect x="40" y="58" width="380" height="172" class="space"/>
+    <text x="408" y="79" text-anchor="end" class="space-label">样本空间</text>
+    <circle cx="185" cy="150" r="60" class="region" clip-path="url(#inside-b)"/>
+    <circle cx="185" cy="150" r="60" class="outline"/>
+    <circle cx="275" cy="150" r="60" class="outline"/>
+    <text x="161" y="159" text-anchor="middle" class="label">A</text>
+    <text x="299" y="159" text-anchor="middle" class="label">B</text>
+    <text x="230" y="260" text-anchor="middle" class="caption">只选取两个事件共同包含的结果</text>
+  </g>
+
+  <g transform="translate(30 700)">
+    <rect width="460" height="280" rx="12" class="panel"/>
+    <text x="24" y="36" class="panel-title">互不相容：不能同时发生</text>
+    <rect x="40" y="58" width="380" height="172" class="space"/>
+    <text x="408" y="79" text-anchor="end" class="space-label">样本空间</text>
+    <circle cx="165" cy="150" r="50" class="outline"/>
+    <circle cx="295" cy="150" r="50" class="outline"/>
+    <text x="165" y="159" text-anchor="middle" class="label">A</text>
+    <text x="295" y="159" text-anchor="middle" class="label">B</text>
+    <text x="230" y="260" text-anchor="middle" class="caption">没有共同结果；圈外仍可有其他结果</text>
+  </g>
+
+  <g transform="translate(510 700)">
+    <rect width="460" height="280" rx="12" class="panel"/>
+    <text x="24" y="36" class="panel-title">补集：A 不发生</text>
+    <rect x="40" y="58" width="380" height="172" class="space"/>
+    <rect x="40" y="58" width="380" height="172" class="region" mask="url(#outside-a)"/>
+    <rect x="40" y="58" width="380" height="172" class="outline"/>
+    <text x="408" y="79" text-anchor="end" class="space-label">样本空间</text>
+    <circle cx="230" cy="150" r="60" class="outline"/>
+    <text x="230" y="159" text-anchor="middle" class="label">A</text>
+    <text x="230" y="260" text-anchor="middle" class="caption">选取样本空间中所有不属于 A 的结果</text>
+  </g>
+
+  <g transform="translate(30 1000)">
+    <rect width="460" height="280" rx="12" class="panel"/>
+    <text x="24" y="36" class="panel-title">差：A 发生而 B 不发生</text>
+    <rect x="40" y="58" width="380" height="172" class="space"/>
+    <text x="408" y="79" text-anchor="end" class="space-label">样本空间</text>
+    <circle cx="185" cy="150" r="60" class="region" mask="url(#without-b)"/>
+    <circle cx="185" cy="150" r="60" class="outline"/>
+    <circle cx="275" cy="150" r="60" class="outline"/>
+    <text x="161" y="159" text-anchor="middle" class="label">A</text>
+    <text x="299" y="159" text-anchor="middle" class="label">B</text>
+    <text x="230" y="260" text-anchor="middle" class="caption">从 A 中剔除与 B 重叠的部分</text>
+  </g>
+
+  <g transform="translate(510 1000)">
+    <rect width="460" height="280" rx="12" class="panel"/>
+    <text x="24" y="36" class="panel-title">读图说明</text>
+    <rect x="27" y="67" width="28" height="24" rx="3" class="region"/>
+    <text x="70" y="87" class="legend">蓝色：所选事件区域</text>
+    <circle cx="41" cy="122" r="12" class="outline"/>
+    <text x="70" y="129" class="legend">轮廓：只描述集合之间的关系</text>
+    <text x="27" y="183" class="legend">互不相容：可以都不发生</text>
+    <text x="27" y="220" class="legend">对立：不能同时发生，</text>
+    <text x="87" y="247" class="legend">也不能都不发生</text>
+  </g>
+</svg>

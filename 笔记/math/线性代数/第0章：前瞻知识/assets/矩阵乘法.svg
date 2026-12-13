@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1360" viewBox="0 0 1600 1360">
+  <defs>
+    <filter id="shadow" x="-10%" y="-15%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="7" stdDeviation="9" flood-color="#173b5e" flood-opacity="0.10"/>
+    </filter>
+    <marker id="arrow-blue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#327fbd"/>
+    </marker>
+    <marker id="arrow-gold" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#d29120"/>
+    </marker>
+  </defs>
+
+  <style>
+    text{font-family:"Microsoft YaHei","Noto Sans CJK SC","Segoe UI",sans-serif;fill:#173a59}
+    .title{font-size:42px;font-weight:700}
+    .subtitle{font-size:23px;fill:#627d92}
+    .step{font-size:24px;font-weight:700;fill:#ffffff}
+    .heading{font-size:29px;font-weight:700}
+    .body{font-size:22px;fill:#557187}
+    .matrix-name{font-size:28px;font-weight:700}
+    .symbol{font-size:38px;font-weight:700}
+    .entry{font-size:27px;font-family:"Cambria Math","Times New Roman",serif;font-style:italic}
+    .sub{font-size:17px;font-style:normal}
+    .formula{font-size:31px;font-family:"Cambria Math","Times New Roman",serif;font-style:italic}
+    .formula-sub{font-size:19px;font-style:normal}
+    .note{font-size:21px;fill:#6b8090}
+    .card{fill:#ffffff;stroke:#d5e3ed;stroke-width:2}
+    .cell{fill:#ffffff;stroke:#75a9d0;stroke-width:2}
+    .row-hi{fill:#fff0c7;stroke:#d69b28;stroke-width:3}
+    .col-hi{fill:#dff1ff;stroke:#438fc7;stroke-width:3}
+    .target-hi{fill:#e1f5e9;stroke:#57a778;stroke-width:3}
+  </style>
+
+  <rect width="1600" height="1360" fill="#f5f9fc"/>
+  <text x="82" y="70" class="title">矩阵乘法：一格结果是怎样算出来的？</text>
+  <text x="82" y="111" class="subtitle">以结果矩阵左上角的元素为例，逐层拆解“左边取行、右边取列、对应相乘、最后相加”。</text>
+
+  <!-- 第一层：总览 -->
+  <rect x="70" y="145" width="1460" height="320" rx="24" class="card" filter="url(#shadow)"/>
+  <rect x="70" y="145" width="14" height="320" rx="7" fill="#327fbd"/>
+  <rect x="105" y="171" width="120" height="42" rx="21" fill="#327fbd"/>
+  <text x="128" y="201" class="step">第 1 层</text>
+  <text x="250" y="203" class="heading">先看整体：行与列共同决定结果中的位置</text>
+  <text x="250" y="245" class="body">矩阵 A 选取第 i 行，矩阵 B 选取第 j 列，那么运算后的结果放在矩阵 C 的第 i 行第 j 列。</text>
+
+  <text x="225" y="283" class="matrix-name">A</text>
+  <g transform="translate(165 303)">
+    <rect x="0" y="0" width="110" height="62" class="row-hi"/>
+    <rect x="110" y="0" width="110" height="62" class="row-hi"/>
+    <rect x="0" y="62" width="110" height="62" class="cell"/>
+    <rect x="110" y="62" width="110" height="62" class="cell"/>
+    <text x="34" y="41" class="entry">a<tspan class="sub" baseline-shift="sub">11</tspan></text>
+    <text x="144" y="41" class="entry">a<tspan class="sub" baseline-shift="sub">12</tspan></text>
+    <text x="34" y="103" class="entry">a<tspan class="sub" baseline-shift="sub">21</tspan></text>
+    <text x="144" y="103" class="entry">a<tspan class="sub" baseline-shift="sub">22</tspan></text>
+  </g>
+
+  <text x="445" y="380" class="symbol">×</text>
+
+  <text x="615" y="283" class="matrix-name">B</text>
+  <g transform="translate(555 303)">
+    <rect x="0" y="0" width="110" height="62" class="col-hi"/>
+    <rect x="110" y="0" width="110" height="62" class="cell"/>
+    <rect x="0" y="62" width="110" height="62" class="col-hi"/>
+    <rect x="110" y="62" width="110" height="62" class="cell"/>
+    <text x="34" y="41" class="entry">b<tspan class="sub" baseline-shift="sub">11</tspan></text>
+    <text x="144" y="41" class="entry">b<tspan class="sub" baseline-shift="sub">12</tspan></text>
+    <text x="34" y="103" class="entry">b<tspan class="sub" baseline-shift="sub">21</tspan></text>
+    <text x="144" y="103" class="entry">b<tspan class="sub" baseline-shift="sub">22</tspan></text>
+  </g>
+
+  <text x="835" y="380" class="symbol">=</text>
+
+  <text x="1080" y="283" class="matrix-name">C = AB</text>
+  <g transform="translate(1020 303)">
+    <rect x="0" y="0" width="125" height="62" class="target-hi"/>
+    <rect x="125" y="0" width="125" height="62" class="cell"/>
+    <rect x="0" y="62" width="125" height="62" class="cell"/>
+    <rect x="125" y="62" width="125" height="62" class="cell"/>
+    <text x="40" y="41" class="entry">c<tspan class="sub" baseline-shift="sub">11</tspan></text>
+    <text x="165" y="41" class="entry">c<tspan class="sub" baseline-shift="sub">12</tspan></text>
+    <text x="40" y="103" class="entry">c<tspan class="sub" baseline-shift="sub">21</tspan></text>
+    <text x="165" y="103" class="entry">c<tspan class="sub" baseline-shift="sub">22</tspan></text>
+  </g>
+  <text x="178" y="452" class="note">黄色：A 的第 1 行</text>
+  <text x="558" y="452" class="note">蓝色：B 的第 1 列</text>
+  <text x="1016" y="452" class="note">绿色：C 的第 1 行第 1 列</text>
+
+  <!-- 第二层：取行取列 -->
+  <rect x="70" y="480" width="1460" height="280" rx="24" class="card" filter="url(#shadow)"/>
+  <rect x="70" y="480" width="14" height="280" rx="7" fill="#d29120"/>
+  <rect x="105" y="506" width="120" height="42" rx="21" fill="#d29120"/>
+  <text x="128" y="536" class="step">第 2 层</text>
+  <text x="250" y="538" class="heading">把参与计算的行与列单独抽出来</text>
+  <text x="220" y="582" class="body">求 c₁₁：从 A 取第 1 行，从 B 取第 1 列。两个位置的“1”分别指出所取的行号和列号。</text>
+
+  <text x="174" y="640" class="matrix-name">A 的第 1 行</text>
+  <g transform="translate(160 665)">
+    <rect x="0" y="0" width="135" height="68" rx="8" class="row-hi"/>
+    <rect x="135" y="0" width="135" height="68" rx="8" class="row-hi"/>
+    <text x="47" y="45" class="entry">a<tspan class="sub" baseline-shift="sub">11</tspan></text>
+    <text x="182" y="45" class="entry">a<tspan class="sub" baseline-shift="sub">12</tspan></text>
+  </g>
+
+  <path d="M470 699 H580" fill="none" stroke="#8ba7ba" stroke-width="4" marker-end="url(#arrow-blue)"/>
+  <text x="617" y="710" class="matrix-name">与</text>
+
+  <text x="775" y="625" class="matrix-name">B 的第 1 列</text>
+  <g transform="translate(805 640)">
+    <rect x="0" y="0" width="135" height="48" rx="8" class="col-hi"/>
+    <rect x="0" y="48" width="135" height="48" rx="8" class="col-hi"/>
+    <text x="47" y="34" class="entry">b<tspan class="sub" baseline-shift="sub">11</tspan></text>
+    <text x="47" y="82" class="entry">b<tspan class="sub" baseline-shift="sub">21</tspan></text>
+  </g>
+
+  <path d="M1005 699 H1110" fill="none" stroke="#8ba7ba" stroke-width="4" marker-end="url(#arrow-blue)"/>
+  <rect x="1165" y="651" width="235" height="88" rx="15" fill="#eef8f2" stroke="#66ad83" stroke-width="3"/>
+  <text x="1201" y="706" class="formula">→ c<tspan class="formula-sub" baseline-shift="sub">11</tspan></text>
+
+  <!-- 第三层：配对相乘 -->
+  <rect x="70" y="795" width="1460" height="270" rx="24" class="card" filter="url(#shadow)"/>
+  <rect x="70" y="795" width="14" height="270" rx="7" fill="#6f63b5"/>
+  <rect x="105" y="821" width="120" height="42" rx="21" fill="#6f63b5"/>
+  <text x="128" y="851" class="step">第 3 层</text>
+  <text x="250" y="853" class="heading">同一位置的元素两两配对，相乘后暂不相加</text>
+
+  <rect x="145" y="905" width="515" height="108" rx="18" fill="#fffaf0" stroke="#e3bd66" stroke-width="2"/>
+  <circle cx="195" cy="959" r="27" fill="#f7d887"/>
+  <text x="185" y="968" class="heading">①</text>
+  <text x="250" y="971" class="formula">a<tspan class="formula-sub" baseline-shift="sub">11</tspan><tspan baseline-shift="baseline"> · b</tspan><tspan class="formula-sub" baseline-shift="sub">11</tspan></text>
+  <text x="493" y="971" class="body">第一对</text>
+
+  <text x="718" y="974" class="symbol">+</text>
+
+  <rect x="805" y="905" width="515" height="108" rx="18" fill="#f1f8ff" stroke="#8bbbe0" stroke-width="2"/>
+  <circle cx="855" cy="959" r="27" fill="#b9dcf4"/>
+  <text x="845" y="968" class="heading">②</text>
+  <text x="910" y="971" class="formula">a<tspan class="formula-sub" baseline-shift="sub">12</tspan><tspan baseline-shift="baseline"> · b</tspan><tspan class="formula-sub" baseline-shift="sub">21</tspan></text>
+  <text x="1153" y="971" class="body">第二对</text>
+
+  <!-- 第四层：求和落位 -->
+  <rect x="70" y="1100" width="1460" height="205" rx="24" class="card" filter="url(#shadow)"/>
+  <rect x="70" y="1100" width="14" height="205" rx="7" fill="#4e9b77"/>
+  <rect x="105" y="1126" width="120" height="42" rx="21" fill="#4e9b77"/>
+  <text x="128" y="1156" class="step">第 4 层</text>
+  <text x="250" y="1158" class="heading">把乘积相加，并填回结果矩阵的目标位置</text>
+
+  <rect x="180" y="1200" width="940" height="72" rx="16" fill="#eef8f2" stroke="#76b48f" stroke-width="2"/>
+  <text x="282" y="1248" class="formula">c<tspan class="formula-sub" baseline-shift="sub">11</tspan><tspan baseline-shift="baseline"> = a</tspan><tspan class="formula-sub" baseline-shift="sub">11</tspan><tspan baseline-shift="baseline">b</tspan><tspan class="formula-sub" baseline-shift="sub">11</tspan><tspan baseline-shift="baseline"> + a</tspan><tspan class="formula-sub" baseline-shift="sub">12</tspan><tspan baseline-shift="baseline">b</tspan><tspan class="formula-sub" baseline-shift="sub">21</tspan></text>
+  <path d="M1145 1236 H1220" fill="none" stroke="#4e9b77" stroke-width="4" marker-end="url(#arrow-blue)"/>
+  <g transform="translate(1260 1178)">
+    <rect x="0" y="0" width="92" height="52" class="target-hi"/>
+    <rect x="92" y="0" width="92" height="52" class="cell"/>
+    <rect x="0" y="52" width="92" height="52" class="cell"/>
+    <rect x="92" y="52" width="92" height="52" class="cell"/>
+    <text x="28" y="36" class="entry">c<tspan class="sub" baseline-shift="sub">11</tspan></text>
+    <text x="124" y="37" class="note">…</text>
+    <text x="32" y="89" class="note">…</text>
+    <text x="124" y="89" class="note">…</text>
+  </g>
+
+  <text x="90" y="1337" class="note">通用规则：结果中的 cᵢⱼ，等于 A 的第 i 行与 B 的第 j 列作点积。</text>
+</svg>

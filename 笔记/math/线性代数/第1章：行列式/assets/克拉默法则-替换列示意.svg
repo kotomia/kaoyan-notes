@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+  <rect width="1200" height="620" rx="28" fill="#f8fbff"/>
+  <text x="600" y="68" text-anchor="middle" font-family="Microsoft YaHei, Arial" font-size="31" font-weight="700" fill="#183b66">克拉默法则：用常数列替换一列系数</text>
+  <text x="265" y="128" text-anchor="middle" font-family="Microsoft YaHei, Arial" font-size="23" fill="#4f6580">系数行列式  D</text>
+  <text x="925" y="128" text-anchor="middle" font-family="Microsoft YaHei, Arial" font-size="23" fill="#4f6580">替换后的行列式  Dᵢ</text>
+  <g transform="translate(88,165)">
+    <path d="M30 0h-20v290h20 M342 0h20v290h-20" fill="none" stroke="#234b74" stroke-width="4"/>
+    <rect x="33" y="8" width="86" height="274" rx="8" fill="#edf3f9"/>
+    <rect x="125" y="8" width="86" height="274" rx="8" fill="#edf3f9"/>
+    <rect x="217" y="8" width="86" height="274" rx="8" fill="#d9efff" stroke="#2787c8" stroke-width="3"/>
+    <text x="76" y="-18" text-anchor="middle" font-family="Arial" font-size="23" fill="#3b5877">C₁</text>
+    <text x="168" y="-18" text-anchor="middle" font-family="Arial" font-size="23" fill="#3b5877">⋯</text>
+    <text x="260" y="-18" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#1677b8">Cᵢ</text>
+    <text x="76" y="72" text-anchor="middle" font-family="Arial" font-size="25" fill="#27445f">a₁₁</text>
+    <text x="76" y="154" text-anchor="middle" font-family="Arial" font-size="25" fill="#27445f">⋮</text>
+    <text x="76" y="242" text-anchor="middle" font-family="Arial" font-size="25" fill="#27445f">aₙ₁</text>
+    <text x="168" y="154" text-anchor="middle" font-family="Arial" font-size="27" fill="#27445f">⋯</text>
+    <text x="260" y="72" text-anchor="middle" font-family="Arial" font-size="25" fill="#1677b8">a₁ᵢ</text>
+    <text x="260" y="154" text-anchor="middle" font-family="Arial" font-size="25" fill="#1677b8">⋮</text>
+    <text x="260" y="242" text-anchor="middle" font-family="Arial" font-size="25" fill="#1677b8">aₙᵢ</text>
+  </g>
+  <g transform="translate(480,222)">
+    <path d="M0 56h152" stroke="#2787c8" stroke-width="5" stroke-linecap="round"/>
+    <path d="M152 56l-18-13m18 13l-18 13" fill="none" stroke="#2787c8" stroke-width="5" stroke-linecap="round"/>
+    <text x="76" y="18" text-anchor="middle" font-family="Microsoft YaHei, Arial" font-size="23" font-weight="700" fill="#1677b8">第 i 列替换为 b</text>
+    <rect x="38" y="88" width="78" height="150" rx="12" fill="#f4e9ff" stroke="#9a55c7" stroke-width="2"/>
+    <text x="77" y="125" text-anchor="middle" font-family="Arial" font-size="23" fill="#70408f">b₁</text>
+    <text x="77" y="169" text-anchor="middle" font-family="Arial" font-size="23" fill="#70408f">⋮</text>
+    <text x="77" y="213" text-anchor="middle" font-family="Arial" font-size="23" fill="#70408f">bₙ</text>
+  </g>
+  <g transform="translate(760,165)">
+    <path d="M30 0h-20v290h20 M342 0h20v290h-20" fill="none" stroke="#234b74" stroke-width="4"/>
+    <rect x="33" y="8" width="86" height="274" rx="8" fill="#edf3f9"/>
+    <rect x="125" y="8" width="86" height="274" rx="8" fill="#edf3f9"/>
+    <rect x="217" y="8" width="86" height="274" rx="8" fill="#f4e9ff" stroke="#9a55c7" stroke-width="3"/>
+    <text x="76" y="-18" text-anchor="middle" font-family="Arial" font-size="23" fill="#3b5877">C₁</text>
+    <text x="168" y="-18" text-anchor="middle" font-family="Arial" font-size="23" fill="#3b5877">⋯</text>
+    <text x="260" y="-18" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#7c3d9f">b</text>
+    <text x="76" y="154" text-anchor="middle" font-family="Arial" font-size="27" fill="#27445f">⋮</text>
+    <text x="168" y="154" text-anchor="middle" font-family="Arial" font-size="27" fill="#27445f">⋯</text>
+    <text x="260" y="72" text-anchor="middle" font-family="Arial" font-size="25" fill="#70408f">b₁</text>
+    <text x="260" y="154" text-anchor="middle" font-family="Arial" font-size="25" fill="#70408f">⋮</text>
+    <text x="260" y="242" text-anchor="middle" font-family="Arial" font-size="25" fill="#70408f">bₙ</text>
+  </g>
+  <rect x="240" y="510" width="720" height="66" rx="18" fill="#eaf6f0" stroke="#a5d5bc" stroke-width="2"/>
+  <text x="600" y="553" text-anchor="middle" font-family="Arial, Microsoft YaHei" font-size="28" font-weight="700" fill="#28714b">D ≠ 0  ⇒  xᵢ = Dᵢ / D</text>
+</svg>

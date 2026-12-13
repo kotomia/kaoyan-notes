@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="zh" dir="ltr"><head><title>1.二重积分的概念与性质 · 数学一与政治</title><meta charset="utf-8"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="考研笔记"/><meta property="og:title" content="1.二重积分的概念与性质 · 数学一与政治"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="1.二重积分的概念与性质 · 数学一与政治"/><meta name="twitter:description" content="二重积分的概念与性质 二重积分：概念、性质与对称性 本讲是整个重积分（二重、三重）的基础：定义（分割—求和—取极限）、几何意义（曲顶柱体体积）、八大性质（估值不等式与中值定理最常用），以及对称性（普通对称性 + 轮换对称性）。高频考法是把”比大小&quot;&quot;一点处求导”等计算型问题化归为性质与对称性的应用。 一、二重积分的概念 1.1 二重积分的定义 定义 1.1（二重积分） 设 f(x,y) 是有界闭区域 D 上的有界函数，将 D 任意分成 n 个小闭区域 \Delta\sigma_1,\ \Delta\sigma_2,\ \dots,\ \Delta\sigma_n, 其中 \..."/><meta property="og:description" content="二重积分的概念与性质 二重积分：概念、性质与对称性 本讲是整个重积分（二重、三重）的基础：定义（分割—求和—取极限）、几何意义（曲顶柱体体积）、八大性质（估值不等式与中值定理最常用），以及对称性（普通对称性 + 轮换对称性）。高频考法是把”比大小&quot;&quot;一点处求导”等计算型问题化归为性质与对称性的应用。 一、二重积分的概念 1.1 二重积分的定义 定义 1.1（二重积分） 设 f(x,y) 是有界闭区域 D 上的有界函数，将 D 任意分成 n 个小闭区域 \Delta\sigma_1,\ \Delta\sigma_2,\ \dots,\ \Delta\sigma_n, 其中 \..."/><meta property="og:image:alt" content="二重积分的概念与性质 二重积分：概念、性质与对称性 本讲是整个重积分（二重、三重）的基础：定义（分割—求和—取极限）、几何意义（曲顶柱体体积）、八大性质（估值不等式与中值定理最常用），以及对称性（普通对称性 + 轮换对称性）。高频考法是把”比大小&quot;&quot;一点处求导”等计算型问题化归为性质与对称性的应用。 一、二重积分的概念 1.1 二重积分的定义 定义 1.1（二重积分） 设 f(x,y) 是有界闭区域 D 上的有界函数，将 D 任意分成 n 个小闭区域 \Delta\sigma_1,\ \Delta\sigma_2,\ \dots,\ \Delta\sigma_n, 其中 \..."/><meta property="og:image" content="https://kotomia.github.io/kaoyan-notes/static/og-image.png"/><meta property="og:image:url" content="https://kotomia.github.io/kaoyan-notes/static/og-image.png"/><meta name="twitter:image" content="https://kotomia.github.io/kaoyan-notes/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="kotomia.github.io/kaoyan-notes"/><meta property="og:url" content="https://kotomia.github.io/kaoyan-notes/笔记/math/高等数学/第11章：二重积分/1.二重积分的概念与性质"/><meta property="twitter:url" content="https://kotomia.github.io/kaoyan-notes/笔记/math/高等数学/第11章：二重积分/1.二重积分的概念与性质"/><link rel="icon" href="../../../../static/icon.png"/><meta name="description" content="二重积分的概念与性质 二重积分：概念、性质与对称性 本讲是整个重积分（二重、三重）的基础：定义（分割—求和—取极限）、几何意义（曲顶柱体体积）、八大性质（估值不等式与中值定理最常用），以及对称性（普通对称性 + 轮换对称性）。高频考法是把”比大小&quot;&quot;一点处求导”等计算型问题化归为性质与对称性的应用。 一、二重积分的概念 1.1 二重积分的定义 定义 1.1（二重积分） 设 f(x,y) 是有界闭区域 D 上的有界函数，将 D 任意分成 n 个小闭区域 \Delta\sigma_1,\ \Delta\sigma_2,\ \dots,\ \Delta\sigma_n, 其中 \..."/><meta name="generator" content="Quartz"/><link href="../../../../index.css" rel="stylesheet" type="text/css" spa-preserve/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  padding: 2rem;
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiQzpcXFVzZXJzXFznlLDnhIznhplcXERlc2t0b3BcXE9ic2lkaWFuIFZhdWx0XFxfZXhwb3J0XFxxdWFydHpcXHF1YXJ0elxcY29tcG9uZW50c1xcc3R5bGVzIiwic291cmNlcyI6WyJtZXJtYWlkLmlubGluZS5zY3NzIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBOztBQUdGO0VBQ0U7RUFDQTs7QUFHRjtFQUNFOzs7QUFLRjtFQUNFO0VBQ0E7OztBQUlKO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFOztBQUdGO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUlKO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTs7QUFHRjtFQUNFOztBQUlGO0VBQ0U7RUFDQTtFQUNBIiwic291cmNlc0NvbnRlbnQiOlsiLmV4cGFuZC1idXR0b24ge1xuICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gIGRpc3BsYXk6IGZsZXg7XG4gIGZsb2F0OiByaWdodDtcbiAgcGFkZGluZzogMC40cmVtO1xuICBtYXJnaW46IDAuM3JlbTtcbiAgcmlnaHQ6IDA7IC8vIE5PVEU6IHJpZ2h0IHdpbGwgYmUgc2V0IGluIG1lcm1haWQuaW5saW5lLnRzXG4gIGNvbG9yOiB2YXIoLS1ncmF5KTtcbiAgYm9yZGVyLWNvbG9yOiB2YXIoLS1kYXJrKTtcbiAgYmFja2dyb3VuZC1jb2xvcjogdmFyKC0tbGlnaHQpO1xuICBib3JkZXI6IDFweCBzb2xpZDtcbiAgYm9yZGVyLXJhZGl1czogNXB4O1xuICBvcGFjaXR5OiAwO1xuICB0cmFuc2l0aW9uOiAwLjJzO1xuXG4gICYgPiBzdmcge1xuICAgIGZpbGw6IHZhcigtLWxpZ2h0KTtcbiAgICBmaWx0ZXI6IGNvbnRyYXN0KDAuMyk7XG4gIH1cblxuICAmOmhvdmVyIHtcbiAgICBjdXJzb3I6IHBvaW50ZXI7XG4gICAgYm9yZGVyLWNvbG9yOiB2YXIoLS1zZWNvbmRhcnkpO1xuICB9XG5cbiAgJjpmb2N1cyB7XG4gICAgb3V0bGluZTogMDtcbiAgfVxufVxuXG5wcmUge1xuICAmOmhvdmVyID4gLmV4cGFuZC1idXR0b24ge1xuICAgIG9wYWNpdHk6IDE7XG4gICAgdHJhbnNpdGlvbjogMC4ycztcbiAgfVxufVxuXG4jbWVybWFpZC1jb250YWluZXIge1xuICBwb3NpdGlvbjogZml4ZWQ7XG4gIGNvbnRhaW46IGxheW91dDtcbiAgei1pbmRleDogOTk5O1xuICBsZWZ0OiAwO1xuICB0b3A6IDA7XG4gIHdpZHRoOiAxMDB2dztcbiAgaGVpZ2h0OiAxMDB2aDtcbiAgb3ZlcmZsb3c6IGhpZGRlbjtcbiAgZGlzcGxheTogbm9uZTtcbiAgYmFja2Ryb3AtZmlsdGVyOiBibHVyKDRweCk7XG4gIGJhY2tncm91bmQ6IHJnYmEoMCwgMCwgMCwgMC41KTtcblxuICAmLmFjdGl2ZSB7XG4gICAgZGlzcGxheTogaW5saW5lLWJsb2NrO1xuICB9XG5cbiAgJiA+ICNtZXJtYWlkLXNwYWNlIHtcbiAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWxpZ2h0KTtcbiAgICBib3JkZXItcmFkaXVzOiA1cHg7XG4gICAgcG9zaXRpb246IGZpeGVkO1xuICAgIHRvcDogNTAlO1xuICAgIGxlZnQ6IDUwJTtcbiAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZSgtNTAlLCAtNTAlKTtcbiAgICBoZWlnaHQ6IDgwdmg7XG4gICAgd2lkdGg6IDgwdnc7XG4gICAgb3ZlcmZsb3c6IGhpZGRlbjtcblxuICAgICYgPiAubWVybWFpZC1jb250ZW50IHtcbiAgICAgIHBhZGRpbmc6IDJyZW07XG4gICAgICBwb3NpdGlvbjogcmVsYXRpdmU7XG4gICAgICB0cmFuc2Zvcm0tb3JpZ2luOiAwIDA7XG4gICAgICB0cmFuc2l0aW9uOiB0cmFuc2Zvcm0gMC4xcyBlYXNlO1xuICAgICAgb3ZlcmZsb3c6IHZpc2libGU7XG4gICAgICBtaW4taGVpZ2h0OiAyMDBweDtcbiAgICAgIG1pbi13aWR0aDogMjAwcHg7XG5cbiAgICAgIHByZSB7XG4gICAgICAgIG1hcmdpbjogMDtcbiAgICAgICAgYm9yZGVyOiBub25lO1xuICAgICAgfVxuXG4gICAgICBzdmcge1xuICAgICAgICBtYXgtd2lkdGg6IG5vbmU7XG4gICAgICAgIGhlaWdodDogYXV0bztcbiAgICAgIH1cbiAgICB9XG5cbiAgICAmID4gLm1lcm1haWQtY29udHJvbHMge1xuICAgICAgcG9zaXRpb246IGFic29sdXRlO1xuICAgICAgYm90dG9tOiAyMHB4O1xuICAgICAgcmlnaHQ6IDIwcHg7XG4gICAgICBkaXNwbGF5OiBmbGV4O1xuICAgICAgZ2FwOiA4cHg7XG4gICAgICBwYWRkaW5nOiA4cHg7XG4gICAgICBiYWNrZ3JvdW5kOiB2YXIoLS1saWdodCk7XG4gICAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgICAgYm9yZGVyLXJhZGl1czogNnB4O1xuICAgICAgYm94LXNoYWRvdzogMCAycHggNHB4IHJnYmEoMCwgMCwgMCwgMC4xKTtcbiAgICAgIHotaW5kZXg6IDI7XG5cbiAgICAgIC5tZXJtYWlkLWNvbnRyb2wtYnV0dG9uIHtcbiAgICAgICAgZGlzcGxheTogZmxleDtcbiAgICAgICAgYWxpZ24taXRlbXM6IGNlbnRlcjtcbiAgICAgICAganVzdGlmeS1jb250ZW50OiBjZW50ZXI7XG4gICAgICAgIHdpZHRoOiAzMnB4O1xuICAgICAgICBoZWlnaHQ6IDMycHg7XG4gICAgICAgIHBhZGRpbmc6IDA7XG4gICAgICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0KTtcbiAgICAgICAgY29sb3I6IHZhcigtLWRhcmspO1xuICAgICAgICBib3JkZXItcmFkaXVzOiA0cHg7XG4gICAgICAgIGN1cnNvcjogcG9pbnRlcjtcbiAgICAgICAgZm9udC1zaXplOiAxNnB4O1xuICAgICAgICBmb250LWZhbWlseTogdmFyKC0tYm9keUZvbnQpO1xuICAgICAgICB0cmFuc2l0aW9uOiBhbGwgMC4ycyBlYXNlO1xuXG4gICAgICAgICY6aG92ZXIge1xuICAgICAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICAgIH1cblxuICAgICAgICAmOmFjdGl2ZSB7XG4gICAgICAgICAgdHJhbnNmb3JtOiB0cmFuc2xhdGVZKDFweCk7XG4gICAgICAgIH1cblxuICAgICAgICAvLyBTdHlsZSB0aGUgcmVzZXQgYnV0dG9uIGRpZmZlcmVudGx5XG4gICAgICAgICY6bnRoLWNoaWxkKDIpIHtcbiAgICAgICAgICB3aWR0aDogYXV0bztcbiAgICAgICAgICBwYWRkaW5nOiAwIDEycHg7XG4gICAgICAgICAgZm9udC1zaXplOiAxNHB4O1xuICAgICAgICB9XG4gICAgICB9XG4gICAgfVxuICB9XG59XG4iXX0= */</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" spa-preserve/><script src="../../../../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../../../../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://kotomia.github.io/kaoyan-notes/index.xml"/></head><body data-slug="笔记/math/高等数学/第11章：二重积分/1.二重积分的概念与性质"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="../../../..">考研笔记</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>搜索</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="搜索些什么" placeholder="搜索些什么"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="暗色模式"><title>暗色模式</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="亮色模式"><title>亮色模式</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="readermode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="readerIcon" fill="currentColor" stroke="currentColor" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" width="64px" height="64px" viewBox="0 0 24 24" aria-label="阅读模式"><title>阅读模式</title><g transform="translate(-1.8, -1.8) scale(1.15, 1.2)"><path d="M8.9891247,2.5 C10.1384702,2.5 11.2209868,2.96705384 12.0049645,3.76669482 C12.7883914,2.96705384 13.8709081,2.5 15.0202536,2.5 L18.7549359,2.5 C19.1691495,2.5 19.5049359,2.83578644 19.5049359,3.25 L19.5046891,4.004 L21.2546891,4.00457396 C21.6343849,4.00457396 21.9481801,4.28672784 21.9978425,4.6528034 L22.0046891,4.75457396 L22.0046891,20.25 C22.0046891,20.6296958 21.7225353,20.943491 21.3564597,20.9931534 L21.2546891,21 L2.75468914,21 C2.37499337,21 2.06119817,20.7178461 2.01153575,20.3517706 L2.00468914,20.25 L2.00468914,4.75457396 C2.00468914,4.37487819 2.28684302,4.061083 2.65291858,4.01142057 L2.75468914,4.00457396 L4.50368914,4.004 L4.50444233,3.25 C4.50444233,2.87030423 4.78659621,2.55650904 5.15267177,2.50684662 L5.25444233,2.5 L8.9891247,2.5 Z M4.50368914,5.504 L3.50468914,5.504 L3.50468914,19.5 L10.9478955,19.4998273 C10.4513189,18.9207296 9.73864328,18.5588115 8.96709342,18.5065584 L8.77307039,18.5 L5.25444233,18.5 C4.87474657,18.5 4.56095137,18.2178461 4.51128895,17.8517706 L4.50444233,17.75 L4.50368914,5.504 Z M19.5049359,17.75 C19.5049359,18.1642136 19.1691495,18.5 18.7549359,18.5 L15.2363079,18.5 C14.3910149,18.5 13.5994408,18.8724714 13.0614828,19.4998273 L20.5046891,19.5 L20.5046891,5.504 L19.5046891,5.504 L19.5049359,17.75 Z M18.0059359,3.999 L15.0202536,4 L14.8259077,4.00692283 C13.9889509,4.06666544 13.2254227,4.50975805 12.7549359,5.212 L12.7549359,17.777 L12.7782651,17.7601316 C13.4923805,17.2719483 14.3447024,17 15.2363079,17 L18.0059359,16.999 L18.0056891,4.798 L18.0033792,4.75457396 L18.0056891,4.71 L18.0059359,3.999 Z M8.9891247,4 L6.00368914,3.999 L6.00599909,4.75457396 L6.00599909,4.75457396 L6.00368914,4.783 L6.00368914,16.999 L8.77307039,17 C9.57551536,17 10.3461406,17.2202781 11.0128313,17.6202194 L11.2536891,17.776 L11.2536891,5.211 C10.8200889,4.56369974 10.1361548,4.13636104 9.37521067,4.02745763 L9.18347055,4.00692283 L8.9891247,4 Z"></path></g></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder?a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;}):!a.isFolder&amp;&amp;b.isFolder?1:-1&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-214"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>探索</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-214" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../../../../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../笔记/">笔记</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../笔记/math/">math</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../笔记/math/高等数学/">高等数学</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../../../../笔记/math/高等数学/第11章：二重积分/">第11章：二重积分</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>1.二重积分的概念与性质</a></div></nav><h1 class="article-title">1.二重积分的概念与性质</h1><p show-comma="true" class="content-meta"><time datetime="2026-09-23T16:00:00.000Z">2026年9月24日</time><span>22分钟阅读</span></p><ul class="tags"><li><a href="../../../../tags/高数" class="internal tag-link">高数</a></li><li><a href="../../../../tags/二重积分" class="internal tag-link">二重积分</a></li><li><a href="../../../../tags/概念" class="internal tag-link">概念</a></li><li><a href="../../../../tags/性质" class="internal tag-link">性质</a></li><li><a href="../../../../tags/对称性" class="internal tag-link">对称性</a></li><li><a href="../../../../tags/轮换对称性" class="internal tag-link">轮换对称性</a></li><li><a href="../../../../tags/中值定理" class="internal tag-link">中值定理</a></li></ul></div></div><article class="popover-hint"><h1 id="二重积分的概念与性质">二重积分的概念与性质<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#二重积分的概念与性质" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<blockquote class="callout abstract" data-callout="abstract">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p> <strong>二重积分：概念、性质与对称性</strong></p></div>
+                  
+                </div>
+<div class="callout-content">
+<p>本讲是整个重积分（二重、三重）的基础：<strong>定义</strong>（分割—求和—取极限）、<strong>几何意义</strong>（曲顶柱体体积）、<strong>八大性质</strong>（估值不等式与中值定理最常用），以及<strong>对称性</strong>（普通对称性 + 轮换对称性）。高频考法是把”比大小&quot;&quot;一点处求导”等计算型问题化归为性质与对称性的应用。</p>
+</div>
+</blockquote>
+<hr/>
+<h2 id="一二重积分的概念">一、二重积分的概念<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#一二重积分的概念" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="11-二重积分的定义">1.1 二重积分的定义<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#11-二重积分的定义" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<blockquote class="callout info" data-callout="info">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p> <strong>定义 1.1（二重积分）</strong></p></div>
+                  
+                </div>
+<div class="callout-content">
+<p>设 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span></span></span></span> 是有界闭区域 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span></span></span></span> 上的<strong>有界函数</strong>，将 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span></span></span></span> <strong>任意</strong>分成 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span> 个小闭区域
+<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord">Δ</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace"> </span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">Δ</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace"> </span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner">…</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mpunct">,</span><span class="mspace"> </span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">Δ</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span></span></span></span>
+其中 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord">Δ</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 既表示第 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6595em;"></span><span class="mord mathnormal">i</span></span></span></span> 个小闭区域，也表示它的<strong>面积</strong>。在每个 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord">Δ</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 上任取一点 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.04601em;">ξ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.046em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">η</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span>，作乘积 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.04601em;">ξ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.046em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">η</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mord">Δ</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 并求和：
+<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.104em;vertical-align:-0.2997em;"></span><span class="mop"><span class="mop op-symbol small-op" style="position:relative;top:0em;">∑</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8043em;"><span style="top:-2.4003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mrel mtight">=</span><span class="mord mtight">1</span></span></span></span><span style="top:-3.2029em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2997em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.04601em;">ξ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.046em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">η</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">Δ</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord">.</span></span></span></span></p>
+<p>记各小区域直径的最大值为 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">λ</span></span></span></span>，若当 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathnormal">λ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">→</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span> 时上述和式的极限存在，且<strong>与区域的分法及点 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.04601em;">ξ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.046em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">η</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span> 的取法无关</strong>，则称此极限值为函数 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span></span></span></span> 在闭区域 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span></span></span></span> 上的<strong>二重积分</strong>：</p>
+<span class="katex-error" title="ParseError: KaTeX parse error: Expected 'EOF', got '}' at position 68: …Delta\sigma_i\ }̲.$$
+
+其中 $f(x,y)…" style="color:#cc0000;">=\lim_{\lambda\to0}\sum_{i=1}^{n} f(\xi_i,\eta_i)\,\Delta\sigma_i\ }.$$
+
+其中 $f(x,y)$ 称为**被积函数**，$D$ 称为**积分区域**，$\mathrm{d}\sigma$ 称为**面积元素**。</span>
+</div>
+</blockquote>
+<p>定积分把区间 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">[</span><span class="mord mathnormal">a</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">b</span><span class="mclose">]</span></span></span></span> 分割成小段，二重积分把平面区域 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span></span></span></span> 分割成小面积块 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord">Δ</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:-0.0359em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span>。二者同为”分割、求和、取极限”，只是从一维区间升级为二维区域。</p>
+<h3 id="12-几何意义曲顶柱体体积">1.2 几何意义（曲顶柱体体积）<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#12-几何意义曲顶柱体体积" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>设 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span>。<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span></span></span></span> 可作为底面积为 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathrm">d</span><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span></span></span></span> 的柱体微元在点 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span></span></span></span> 处的高，“小竖条”体积为 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathrm">d</span><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span></span></span></span>，把所有”小竖条”在 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span></span></span></span> 上累加，即得<strong>曲顶柱体的体积</strong>：</p>
+<p><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">V</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.1607em;vertical-align:-0.3557em;"></span><span class="mop"><span class="mop op-symbol small-op" style="margin-right:0.19445em;position:relative;top:-0.0005em;">∬</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1226em;"><span style="top:-2.3443em;margin-left:-0.1945em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.02778em;">D</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3557em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathrm">d</span><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span><span class="mspace" style="margin-right:2em;"></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0</span><span class="mclose">)</span><span class="mord">.</span></span></span></span></p>
+<p>若 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span>，柱体位于 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">x</span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span></span></span></span> 面<strong>下方</strong>，二重积分取<strong>负值</strong>（绝对值仍等于柱体体积）；若 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span></span></span></span> 在 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span></span></span></span> 的某些部分为正、另一些部分为负，则积分等于 <strong><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">x</span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span></span></span></span> 面上方柱体体积减去下方柱体体积之差</strong>。</p>
+<p><img src="../../../../笔记/math/高等数学/第11章：二重积分/assets/fig14-1_曲顶柱体.png" width="auto" height="auto" alt/></p>
+<blockquote>
+<p><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0</span></span></span></span> 时，二重积分 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:2.2717em;vertical-align:-0.9117em;"></span><span class="mop"><span class="mop op-symbol large-op" style="margin-right:0.44445em;position:relative;top:-0.001em;">∬</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:-0.4334em;"><span style="top:-1.7883em;margin-left:-0.4445em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.02778em;">D</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.9117em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathrm">d</span><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span></span></span></span> 的几何意义是<strong>曲顶柱体的体积</strong>——“小竖条”（底面积 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathrm">d</span><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span></span></span></span>、高 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span></span></span></span> 的柱状体积元）在 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span></span></span></span> 上累加。</p>
+</blockquote>
+<hr/>
+<h2 id="二二重积分的性质">二、二重积分的性质<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#二二重积分的性质" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<blockquote class="callout info" data-callout="info">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p> <strong>二重积分的性质</strong></p></div>
+                  
+                </div>
+<div class="callout-content">
+<p>设 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">g</span></span></span></span> 在有界闭区域 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span></span></span></span> 上可积，<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 为 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span></span></span></span> 的面积，<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">M</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">m</span></span></span></span> 分别为 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span></span></span></span> 在 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span></span></span></span> 上的最大值与最小值。</p>
+<p><strong>性质 1（求区域面积）</strong></p>
+<p><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.1607em;vertical-align:-0.3557em;"></span><span class="mop"><span class="mop op-symbol small-op" style="margin-right:0.19445em;position:relative;top:-0.0005em;">∬</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1226em;"><span style="top:-2.3443em;margin-left:-0.1945em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.02778em;">D</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3557em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathrm">d</span><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.1607em;vertical-align:-0.3557em;"></span><span class="mop"><span class="mop op-symbol small-op" style="margin-right:0.19445em;position:relative;top:-0.0005em;">∬</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1226em;"><span style="top:-2.3443em;margin-left:-0.1945em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.02778em;">D</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3557em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathrm">d</span><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span><span class="mord">.</span></span></span></span></p>
+<p>用二重积分可以求平面区域的面积。</p>
+<p><strong>性质 2（可积函数必有界）</strong></p>
+<p>当 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span></span></span></span> 在有界闭区域 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span></span></span></span> 上可积时，<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span></span></span></span> 在 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span></span></span></span> 上<strong>必有界</strong>。</p>
+<p><strong>性质 3（线性性质）</strong></p>
+<p>设 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03148em;">k</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0315em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.03148em;">k</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0315em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 为常数，则</p>
+<span class="katex-error" title="ParseError: KaTeX parse error: Can't use function '$' in math mode at position 77: …athrm{d}\sigma.$̲$
+
+**性质 4（区域可加性…" style="color:#cc0000;">=k_1\iint_D f(x,y)\,\mathrm{d}\sigma\pm k_2\iint_D g(x,y)\,\mathrm{d}\sigma.$$
+
+**性质 4（区域可加性）**
+
+设 $D_1\cup D_2=D$，$D_1\cap D_2=\varnothing$，则
+
+$$\iint_D f(x,y)\,\mathrm{d}\sigma
+=\iint_{D_1}f(x,y)\,\mathrm{d}\sigma+\iint_{D_2}f(x,y)\,\mathrm{d}\sigma.$$
+
+**性质 5（保号性）**
+
+若在 $D$ 上有 $f(x,y)\leq g(x,y)$，则
+
+$$\iint_D f(x,y)\,\mathrm{d}\sigma\leq\iint_D g(x,y)\,\mathrm{d}\sigma.$$
+
+特别地，若 $f(x,y)\geq0$，则 $\displaystyle\iint_D f(x,y)\,\mathrm{d}\sigma\geq0$。
+
+**性质 6（估值不等式）**
+
+设 $M,m$ 分别是 $f(x,y)$ 在闭区域 $D$ 上的最大值与最小值，则
+
+$$mA\leq\iint_D f(x,y)\,\mathrm{d}\sigma\leq MA.$$
+
+**性质 7（绝对值不等式）**
+
+$$\Bigl|\iint_D f(x,y)\,\mathrm{d}\sigma\Bigr|\leq\iint_D |f(x,y)|\,\mathrm{d}\sigma.$$
+
+**性质 8（二重积分中值定理）**
+
+设 $f(x,y)$ 在有界闭区域 $D$ 上连续，$A$ 为 $D$ 的面积，则存在 $(\xi,\eta)\in D$，使得
+
+$$\boxed{\ \iint_D f(x,y)\,\mathrm{d}\sigma=f(\xi,\eta)\cdot A\ }.$$</span>
+</div>
+</blockquote>
+<blockquote class="callout warning" data-callout="warning">
+<div class="callout-title">
+                  <div class="callout-icon"></div>
+                  <div class="callout-title-inner"><p> <strong>性质 6、性质 8 的典型应用</strong></p></div>
+                  
+                </div>
+<div class="callout-content">
+<p>当 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.1607em;vertical-align:-0.3557em;"></span><span class="mop"><span class="mop op-symbol small-op" style="margin-right:0.19445em;position:relative;top:-0.0005em;">∬</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1226em;"><span style="top:-2.3443em;margin-left:-0.1945em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.02778em;">D</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3557em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathrm">d</span><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span></span></span></span> 难以直接计算，但区域 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span></span></span></span> 的<strong>面积 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 容易求出</strong>且 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span></span></span></span> 在 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span></span></span></span> 上连续时，可用<strong>中值定理</strong>把积分写成 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.04601em;">ξ</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">η</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span>；当只需估计积分范围时用<strong>估值不等式</strong>。二者常用于”动态区域在一点处求导”（见例 2）或极限、比大小问题。
+估值不等式与中值定理：<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8193em;vertical-align:-0.136em;"></span><span class="mord mathnormal">m</span><span class="mord mathnormal">A</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1.1607em;vertical-align:-0.3557em;"></span><span class="mop"><span class="mop op-symbol small-op" style="margin-right:0.19445em;position:relative;top:-0.0005em;">∬</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1226em;"><span style="top:-2.3443em;margin-left:-0.1945em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.02778em;">D</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3557em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.10903em;">M</span><span class="mord mathnormal">A</span></span></span></span>，且存在 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.04601em;">ξ</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">η</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">∈</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span></span></span></span> 使 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.1607em;vertical-align:-0.3557em;"></span><span class="mop"><span class="mop op-symbol small-op" style="margin-right:0.19445em;position:relative;top:-0.0005em;">∬</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1226em;"><span style="top:-2.3443em;margin-left:-0.1945em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.02778em;">D</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.3557em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.04601em;">ξ</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">η</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span>（<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal">A</span></span></span></span> 为区域面积）。</p>
+</div>
+</blockquote>
+<hr/>
+<h2 id="三普通对称性">三、普通对称性<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#三普通对称性" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="31-普通对称性">3.1 普通对称性<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#31-普通对称性" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<p>设区域 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">D</span></span></span></span> 关于 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span></span></span></span> 轴对称，如图 14-4 所示。取对称的两块小面积 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathrm">d</span><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span></span></span></span>，对称点分别为 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span></span></span></span> 与 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">−</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span></span></span></span>，则对称点处的高分别为 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span></span></span></span> 与 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord">−</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span></span></span></span>。依据定义，对称位置的两个”小竖条”的体积分别为 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathrm">d</span><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span></span></span></span> 与 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord">−</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathrm">d</span><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span></span></span></span>。</p>
+<p>因为 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord mathrm">d</span><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span></span></span></span> 一样，所以，当 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord">−</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span></span></span></span> 时，<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathrm">d</span><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord">−</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathrm">d</span><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span></span></span></span>，体积相同，则只需计算对称区域的一半，然后乘以 2 即可得到总体积；而当 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">−</span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord">−</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span></span></span></span> 时，<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathrm">d</span><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">−</span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mopen">(</span><span class="mord">−</span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathrm">d</span><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span></span></span></span>，对称区域的体积正好相反，这样累加起来的总体积自然就是 0。于是，我们有</p>
+<span class="katex-error" title="ParseError: KaTeX parse error: Can't use function '$' in math mode at position 112: …y),
+\end{cases}$̲$
+
+其中 $D_1$ 是 $…" style="color:#cc0000;">=\begin{cases}
+2\iint_{D_1}f(x,y)\,\mathrm{d}\sigma, &amp; f(x,y)=f(-x,y),\\[4pt]
+0, &amp; f(x,y)=-f(-x,y),
+\end{cases}$$
+
+其中 $D_1$ 是 $D$ 在 **$y$ 轴右侧**的部分。
+
+由上述微元分析得普通对称性的四条结论：
+
+#### ① 若 $D$ 关于 $y$ 轴对称，则
+
+$$\iint_D f(x,y)\,\mathrm{d}\sigma
+=\begin{cases}
+2\iint_{D_1}f(x,y)\,\mathrm{d}\sigma, &amp; f(x,y)=f(-x,y),\\[4pt]
+0, &amp; f(x,y)=-f(-x,y),
+\end{cases}$$
+
+其中 $D_1$ 是 $D$ 在 $y$ 轴右侧的部分。
+
+![[di-sym-oddeven.png]]
+> 图 14-4：$D$ 关于 $y$ 轴对称（**偶倍奇零**）。对称点 $(x,y)$ 与 $(-x,y)$ 处的&quot;小竖条&quot;体积 $f(x,y)\,\mathrm{d}\sigma$ 与 $f(-x,y)\,\mathrm{d}\sigma$：相等则积 2 倍，相反则相抵为 0。
+
+> [!note] **注：若 $D$ 关于 $x=a\ (a\neq0)$ 对称**
+> 
+>
+> $(x,y)$ 关于 $x=a$ 的对称点为 $(2a-x,y)$，则
+> $$\iint_D f(x,y)\,\mathrm{d}\sigma
+> =\begin{cases}
+> 2\iint_{D_1}f(x,y)\,\mathrm{d}\sigma, &amp; f(x,y)=f(2a-x,y),\\[4pt]
+> 0, &amp; f(x,y)=-f(2a-x,y),
+> \end{cases}$$
+> 其中 $D_1$ 是 $D$ 在 $x=a$ 右侧的部分。
+
+![[di-sym-xa.png]]
+
+#### ② 若 $D$ 关于 $x$ 轴对称，则
+
+$$\iint_D f(x,y)\,\mathrm{d}\sigma
+=\begin{cases}
+2\iint_{D_1}f(x,y)\,\mathrm{d}\sigma, &amp; f(x,y)=f(x,-y),\\[4pt]
+0, &amp; f(x,y)=-f(x,-y),
+\end{cases}$$
+
+其中 $D_1$ 是 $D$ 在 $x$ 轴上侧的部分。
+
+![[di-sym-xaxis.png]]
+
+> [!note] **注：若 $D$ 关于 $y=a\ (a\neq0)$ 对称**
+> 
+>
+> $(x,y)$ 关于 $y=a$ 的对称点为 $(x,2a-y)$，则
+> $$\iint_D f(x,y)\,\mathrm{d}\sigma
+> =\begin{cases}
+> 2\iint_{D_1}f(x,y)\,\mathrm{d}\sigma, &amp; f(x,y)=f(x,2a-y),\\[4pt]
+> 0, &amp; f(x,y)=-f(x,2a-y),
+> \end{cases}$$
+> 其中 $D_1$ 是 $D$ 在 $y=a$ 上侧的部分。
+
+![[di-sym-ya.png]]
+
+#### ③ 若 $D$ 关于原点对称，则
+
+$$\iint_D f(x,y)\,\mathrm{d}\sigma
+=\begin{cases}
+2\iint_{D_1}f(x,y)\,\mathrm{d}\sigma, &amp; f(x,y)=f(-x,-y),\\[4pt]
+0, &amp; f(x,y)=-f(-x,-y),
+\end{cases}$$
+
+其中 $D_1$ 是 $D$ 关于原点对称的半个部分。
+
+![[di-sym-origin.png]]
+
+#### ④ 若 $D$ 关于直线 $y=x$ 对称，则
+
+$$\iint_D f(x,y)\,\mathrm{d}\sigma
+=\begin{cases}
+2\iint_{D_1}f(x,y)\,\mathrm{d}\sigma, &amp; f(x,y)=f(y,x),\\[4pt]
+0, &amp; f(x,y)=-f(y,x),
+\end{cases}$$
+
+其中 $D_1$ 是 $D$ 关于 $y=x$ 对称的半个部分。
+
+![[di-sym-yx.png]]
+
+> [!info] **重要公式**
+> 
+>
+> 当 $D$ 关于 $y=x$ 对称，且 $f(x,y)=-f(y,x)$ 时，
+> $$\boxed{\ \iint_D f(x,y)\,\mathrm{d}\sigma=0\ }.$$
+
+---
+
+## 四、轮换对称性
+
+### 4.1 轮换对称性
+
+> [!example] **引例 1**
+> 
+>
+> $$\iint_D (2x^2+3y^2)\,\mathrm{d}x\,\mathrm{d}y
+> \stackrel{?}{=}
+> \iint_D (2y^2+3x^2)\,\mathrm{d}y\,\mathrm{d}x.$$
+
+$\square$ 因为上述两个积分只是将 $x$ 与 $y$ 这两个字母对调了，而**积分值与用什么字母表示是无关的**，故它们是相等的。
+
+> [!example] **引例 2**
+> 
+>
+> $$\iint_D (2x^2+3y^2)\,\mathrm{d}x\,\mathrm{d}y
+> \stackrel{?}{=}
+> \iint_D (2y^2+3x^2)\,\mathrm{d}y\,\mathrm{d}x.$$
+
+$\square$ 理由如上，它们也是相等的。
+
+引例 2 中的区域 $D$ 在 $x,y$ 对调后不变（即关于 $y=x$ 对称），故抽象得
+
+$$\iint_D f(x,y)\,\mathrm{d}x\,\mathrm{d}y=\iint_D f(y,x)\,\mathrm{d}x\,\mathrm{d}y.$$
+
+> [!info] **轮换对称性定义**
+> 
+>
+> 在直角坐标系下，若把 $x$ 与 $y$ 对调后，区域 $D$ 不变（或区域 $D$ 关于 $y=x$ 对称），则
+> $$\iint_D f(x,y)\,\mathrm{d}\sigma=\iint_D f(y,x)\,\mathrm{d}\sigma
+> \quad\Rightarrow\quad \mathrm{d}x\,\mathrm{d}y=\mathrm{d}y\,\mathrm{d}x.$$
+> 这就是轮换对称性。
+
+![[di-sym-cyclic.png]]
+> $D$ 关于 $y=x$ 对称：对称点 $(x,y)\leftrightarrow(y,x)$，故 $\iint_D f=\iint_D f\ \text{（对调后）}$，从而可用 $\frac12\iint_D[f(x,y)+f(y,x)]$ 化简。
+
+> [!note] **轮换对称性的应用场景**
+> 
+>
+> 当 $\iint_D f(x,y)\,\mathrm{d}\sigma$ 单独**难计算**，但 $f(x,y)+f(y,x)$ 之和**式子简单**时，用轮换对称性：
+> $$I=\iint_D f(x,y)\,\mathrm{d}\sigma=\iint_D f(y,x)\,\mathrm{d}\sigma
+> \ \Longrightarrow\ I=\frac12\iint_D\bigl[f(x,y)+f(y,x)\bigr]\,\mathrm{d}\sigma.$$
+
+> [!example] **典型应用**
+> 
+>
+> 当 $D=\{(x,y)\mid x^2+y^2\le1,\ x\ge0,\ y\ge0\}$ 时，
+> $$\begin{aligned}
+> \iint_D \frac{a f(x)+b f(y)}{f(x)+f(y)}\,\mathrm{d}\sigma
+> &amp;=\iint_D \frac{a f(y)+b f(x)}{f(y)+f(x)}\,\mathrm{d}\sigma \\
+> &amp;=\frac12\iint_D \frac{(a+b)[f(x)+f(y)]}{f(x)+f(y)}\,\mathrm{d}\sigma \\
+> &amp;=\frac12\iint_D(a+b)\,\mathrm{d}\sigma
+> =\frac{a+b}{2}\cdot\frac14\pi\cdot1^2=\frac14\text{个圆面积}.
+> \end{aligned}$$
+
+> [!info] **注：$f(x,y)+f(y,x)$ 为常数时**
+> 
+>
+> (1) 在直角坐标系中，若 $f(x,y)+f(y,x)=a$，则
+> $$I=\frac12\iint_D\bigl[f(x,y)+f(y,x)\bigr]\,\mathrm{d}x\,\mathrm{d}y
+> =\boxed{\ \frac{a}{2}S_D\ },$$
+> 其中 $S_D$ 为区域 $D$ 的面积。
+
+> [!note] **普通对称性与轮换对称性的关系**
+> 
+>
+> (2) 普通对称性中的④与轮换对称性都以 $D$ 关于 $y=x$ 对称为前提：**普通对称性**考查 $f(x,y)$ 与 $f(y,x)$ 相等或相反，**轮换对称性**考查 $f(x,y)+f(y,x)$ 是否简单。当 $f(x,y)=-f(y,x)$ 时，二者一致。
+
+---
+
+
+## 五、典型例题
+
+### 5.1 例 1：不计算积分比大小
+
+> [!example] **例 1**
+> 
+>
+> 设平面闭区域 $D_i\ (i=1,2,3,4)$ 分别由
+> $$L_1:x^2+y^2=1,\quad L_2:x^2+y^2=2,\quad
+> L_3:x^2+2y^2=2,\quad L_4:2x^2+y^2=2$$
+> 围成的平面区域，记 $I_i=\displaystyle\iint_{D_i}\Bigl(1-x^2-\frac12y^2\Bigr)\mathrm{d}x\,\mathrm{d}y$，则 $\max\{I_1,I_2,I_3,I_4\}=(\quad)$。
+>
+> (A) $I_1$　(B) $I_2$　(C) $I_3$　(D) $I_4$
+
+![[di-compare-regions.png]]
+> 四个区域与 $f=1-x^2-\frac12y^2$ 的零曲线（即 $L_4:2x^2+y^2=2$）：$D_1\subset D_4\subset D_2$，$D_3$ 与 $D_4$ 关于 $y=x$ 互换。
+
+**解**：应选 **(D)**。同一函数在不同区域积分比大小，不必算出积分，关键是看被积函数 $f(x,y)=1-\Bigl(x^2+\tfrac12y^2\Bigr)$ 在各区域上的**正负**。
+
+**第一步：求出被积函数等于 $0$ 的边界。**
+
+令 $f(x,y)=0$，即 $1-\Bigl(x^2+\tfrac12y^2\Bigr)=0$，也就是 $x^2+\tfrac{y^2}{2}=1$，即 $2x^2+y^2=2$，正好是 $L_4$。于是
+$$f(x,y)>0\ \Longleftrightarrow\ x^2+\frac{y^2}{2}&lt;1,$$
+即在椭圆 $L_4$ **内部** $f>0$，在其外部 $f&lt;0$。
+
+**第二步：比较各区域与&quot;$f>0$ 区域&quot;的包含关系。**
+
+- $D_1$（单位圆 $x^2+y^2\le1$）整个落在 $L_4$ 内部，即 $D_1\subset D_4$，且 $D_4-D_1$ 上 $f>0$，故 $I_1&lt;I_4$。
+- $D_2$（圆 $x^2+y^2\le2$）虽包含 $D_4$，但在 $D_2-D_4$ 上 $f&lt;0$，故 $I_2&lt;I_4$。
+- $D_3$（$x^2+2y^2\le2$）与 $D_4$ 恰为 $x,y$ 互换，同理 $I_3&lt;I_4$。
+
+**第三步：结论。**
+
+三个候选都小于 $I_4$，故 $\max\{I_1,I_2,I_3,I_4\}=I_4$，选 **(D)**。
+
+$\square$
+
+> [!tip]
+> 
+> &quot;比大小&quot;即找被积函数 $\geq0$ 的区域：谁包含 $f>0$ 的区域最多、同时不包含 $f&lt;0$ 的区域，谁的积分就最大。
+
+### 5.2 例 2：动态区域 + 中值定理求导
+
+> [!example] **例 2**
+> 
+>
+> 设 $D(t)=\{(x,y)\mid 2x^2+3y^2\leq6t\}$（$t\geq0$），
+> $$f(x,y)=\begin{cases}
+> \dfrac{\sqrt{1-(x^2+y^2)}-1}{e^{x^2+y^2}-1}, &amp; (x,y)\neq(0,0),\\[6pt]
+> a, &amp; (x,y)=(0,0)
+> \end{cases}$$
+> 为连续函数，令 $F(t)=\displaystyle\iint_{D(t)}f(x,y)\,\mathrm{d}x\,\mathrm{d}y$，则 $F'_t(0)=$\_\_\_\_\_\_。
+
+**解**：应填 $-\dfrac{\sqrt6\,\pi}{2}$。
+
+**第一步：确定 $a$ 与区域面积。**
+
+因 $f$ 在 $(0,0)$ 连续，$a$ 就是 $f$ 在原点的极限。令 $u=x^2+y^2\to0$，由等价无穷小
+$$\sqrt{1-u}-1=\frac{-u}{\sqrt{1-u}+1}\sim-\frac u2,\qquad e^{u}-1\sim u
+\ \Longrightarrow\ a=-\frac12 .$$
+区域 $D(t):2x^2+3y^2\leq6t$ 是半轴为 $\sqrt{3t}$、$\sqrt{2t}$ 的椭圆，故面积
+$$A(t)=\pi\cdot\sqrt{3t}\cdot\sqrt{2t}=\sqrt6\,\pi t.$$
+
+**第二步：用中值定理把积分写成&quot;函数值与面积的乘积&quot;。**
+
+由二重积分中值定理，存在 $(\xi,\eta)\in D(t)$，使得
+$$F(t)=\iint_{D(t)}f(x,y)\,\mathrm{d}x\,\mathrm{d}y=f(\xi,\eta)\cdot A(t)=\sqrt6\,\pi t\,f(\xi,\eta).$$
+
+**第三步：用导数定义。**
+
+又 $F(0)=\iint_{D(0)}f=0$（$D(0)$ 退化为原点），于是
+$$F'_t(0)=\lim_{t\to0^+}\frac{F(t)-F(0)}{t-0}
+=\lim_{t\to0^+}\frac{\sqrt6\,\pi t\,f(\xi,\eta)}{t}
+=\lim_{t\to0^+}\sqrt6\,\pi\,f(\xi,\eta).$$
+
+**第四步：利用 $f$ 的连续性求极限。**
+
+当 $t\to0^+$ 时，$(\xi,\eta)\in D(t)\to(0,0)$，由 $f$ 连续得 $\lim f(\xi,\eta)=f(0,0)=a=-\dfrac12$，故
+$$\boxed{\ F'_t(0)=\sqrt6\,\pi\cdot\Bigl(-\frac12\Bigr)=-\frac{\sqrt6\,\pi}{2}\ }.\qquad\square$$
+
+> [!tip]
+> 
+> 被积函数已具体化但 $\iint_D f\,\mathrm{d}\sigma$ 直接计算仍困难——用中值定理把它化为&quot;函数值 $\times$ 面积&quot;，再借助 $A(t)$ 的表达式与 $f$ 的连续性求解。
+
+### 5.3 例 3：对称性 + 被积函数正负比大小
+
+> [!example] **例 3**
+> 
+>
+> 设 $J_i=\displaystyle\iint_{D_i}\sqrt[3]{x-y}\,\mathrm{d}x\,\mathrm{d}y\ (i=1,2,3)$，其中
+> $$D_1=\{(x,y)\mid0\leq x\leq1,\ 0\leq y\leq1\},\qquad
+> D_2=\{(x,y)\mid0\leq x\leq1,\ 0\leq y\leq\sqrt{x}\},\qquad
+> D_3=\{(x,y)\mid0\leq x\leq1,\ x^2\leq y\leq1\},$$
+> 则（　　）。
+>
+> (A) $J_1&lt;J_2&lt;J_3$　(B) $J_3&lt;J_1&lt;J_2$　(C) $J_2&lt;J_3&lt;J_1$　(D) $J_2&lt;J_1&lt;J_3$
+
+**解**：应选 **(B)**（$J_3&lt;J_1&lt;J_2$）。
+
+**第一步：$D_1$ 关于 $y=x$ 对称，被积函数为奇 —— $J_1=0$。**
+
+用直线 $y=x$ 把 $D_1$ 分成 $D_{11}$、$D_{12}$ 两部分。$\sqrt[3]{y-x}=-\sqrt[3]{x-y}$，即 $f(y,x)=-f(x,y)$，由普通对称性得
+$$J_1=\iint_{D_1}\sqrt[3]{x-y}\,\mathrm{d}x\,\mathrm{d}y=0.$$
+
+**第二步：$D_2$ 作辅助线造对称，剩余部分 $f\geq0$ —— $J_2>0$。**
+
+作辅助线 $y=x^2$ 把 $D_2$ 分成 $D_{21}$、$D_{22}$ 两部分。由普通对称性 $\iint_{D_{21}}\sqrt[3]{x-y}=0$；在 $D_{22}$ 上 $\sqrt[3]{x-y}\geq0$，由**保号性**知 $J_2>0$。
+
+**第三步：$D_3$ 同理，剩余部分 $f\leq0$ —— $J_3&lt;0$。**
+
+对 $D_3$ 作辅助线 $y=x^2$，对称部分积分为 $0$，余下部分 $\sqrt[3]{x-y}\leq0$，由保号性知 $J_3&lt;0$。故 $J_3&lt;J_1&lt;J_2$。
+
+> [!tip]
+> 
+> 区域不对称时，作辅助线（如 $y=x^2$）把它拆成&quot;对称部分（积分为 0）+ 符号确定部分&quot;，再结合**保号性**判断积分符号。
+
+$\square$
+
+### 5.4 例 4：轮换对称性
+
+> [!example] **例 4**
+> 
+>
+> 设 $f(x)=\displaystyle\iint_{D(x)}\frac{v\ln\sqrt{u^2+v^2}}{u+v}\,\mathrm{d}u\,\mathrm{d}v$，$D(x)=\Bigl\{(u,v)\ \Big|\ \frac14\leq u^2+v^2\leq x^2,\ u>0,\ v>0\Bigr\}$（$x>\frac12$），则 $f(x)=(\quad)$。
+>
+> (A) $\dfrac14\displaystyle\iint_{D(x)}\ln(u^2+v^2)\,\mathrm{d}u\,\mathrm{d}v$　(B) $\dfrac12\displaystyle\iint_{D(x)}\ln(u^2+v^2)\,\mathrm{d}u\,\mathrm{d}v$
+>
+> (C) $\displaystyle\iint_{D(x)}\ln(u^2+v^2)\,\mathrm{d}u\,\mathrm{d}v$　(D) $2\displaystyle\iint_{D(x)}\ln(u^2+v^2)\,\mathrm{d}u\,\mathrm{d}v$
+
+**解**：应选 **(A)**。记 $g(u,v)=\dfrac{v\ln\sqrt{u^2+v^2}}{u+v}$。$D$ 中 $u,v$ 互换后不变（$D$ 关于 $u=v$ 对称），且 $g(u,v)+g(v,u)$ 简单，用轮换对称性：
+
+$$f(x)=\iint_{D(x)}g(u,v)\,\mathrm{d}u\,\mathrm{d}v
+=\iint_{D(x)}g(v,u)\,\mathrm{d}u\,\mathrm{d}v
+=\iint_{D(x)}\frac{u\ln\sqrt{u^2+v^2}}{u+v}\,\mathrm{d}u\,\mathrm{d}v.$$
+
+两式相加取半：
+
+$$f(x)=\frac12\iint_{D(x)}\frac{(u+v)\ln\sqrt{u^2+v^2}}{u+v}\,\mathrm{d}u\,\mathrm{d}v
+=\frac12\iint_{D(x)}\ln\sqrt{u^2+v^2}\,\mathrm{d}u\,\mathrm{d}v
+=\frac14\iint_{D(x)}\ln(u^2+v^2)\,\mathrm{d}u\,\mathrm{d}v.$$
+
+故选 **(A)**。
+
+> [!tip]
+> 
+> $D$ 关于 $y=x$（此处为 $u=v$）对称时：若 $f(x,y)=-f(y,x)$ 或 $f(x,y)=f(y,x)$，用**普通对称性**；若不满足，看 $f(x,y)+f(y,x)$ 是否简单，用**轮换对称性**。本题 $g(u,v)+g(v,u)$ 恰好消去分母中的 $u+v$。
+
+$\square$
+
+### 5.5 例 5：识别黎曼和
+
+> [!example] **例 5**
+> 
+>
+> $$\lim_{n\to\infty}\frac{1}{n^{2}}\sum_{i=1}^{n}\sum_{j=1}^{n}f\Bigl(\frac{i}{n},\ \frac{2j-1}{n}\Bigr)=(\quad)$$
+>
+> (A) $\displaystyle\int_0^1dx\int_0^1f(x,y)\,dy$　(B) $\displaystyle\int_0^1dx\int_0^2f(x,y)\,dy$
+>
+> (C) $\displaystyle\frac12\int_0^1dx\int_0^2f(x,y)\,dy$　(D) $\displaystyle2\int_0^1dx\int_0^2f(x,y)\,dy$
+
+![[di-riemann2.png]]
+> $x_i=\frac{i}{n}$ 取 $[0,1]$ 的**右端点**（步长 $\frac1n$），$y_j=\frac{2j-1}{n}$ 取 $[0,2]$ 的**中点**（步长 $\frac2n$），$n^2$ 个取点铺满矩形 $[0,1]\times[0,2]$。
+
+**解**：应选 **(C)**。和式已经是&quot;分割、求和、取极限&quot;的形状，要做的只有两件事：**读出两条步长**，**把系数配成 $\Delta x\,\Delta y$ 的倍数**。
+
+**第一步：由相邻两项之差读出步长。**
+
+$$\frac{i+1}{n}-\frac{i}{n}=\frac1n,\qquad
+\frac{2(j+1)-1}{n}-\frac{2j-1}{n}=\frac2n.$$
+
+故分割的是矩形
+$$D=[0,1]\times[0,2],\qquad \Delta x=\frac1n,\qquad \Delta y=\frac2n.$$
+
+$x_i$ 取在每个小区间的右端点、$y_j$ 取在中点，都属于定义中&quot;任取 $(\xi_i,\eta_i)$&quot;的合法取法。
+
+**第二步：把系数配成 $\Delta x\,\Delta y$ 的倍数。**
+
+$$\frac{1}{n^{2}}=\frac12\cdot\frac1n\cdot\frac2n=\frac12\,\Delta x\,\Delta y.$$
+
+**第三步：写成黎曼和的标准形。**
+
+$$\frac{1}{n^{2}}\sum_{i=1}^{n}\sum_{j=1}^{n}f\Bigl(\frac{i}{n},\frac{2j-1}{n}\Bigr)
+=\frac12\sum_{i=1}^{n}\sum_{j=1}^{n}f(x_i,y_j)\,\Delta x\,\Delta y
+\ \longrightarrow\ \frac12\iint_D f(x,y)\,\mathrm{d}\sigma.$$
+
+$D$ 是矩形，化为累次积分即
+$$\frac12\int_0^1dx\int_0^2f(x,y)\,dy.$$
+
+$\square$
+
+> [!tip]
+> 
+> 二重黎曼和的标准形是 $\displaystyle\sum_{i}\sum_{j}f(x_i,y_j)\,\Delta x\,\Delta y$：**先由 $x_i,y_j$ 的相邻差读出 $\Delta x,\Delta y$，再反解系数**。区间长度由步长决定——此处 $y$ 步长为 $\frac2n$，说明 $y$ 走遍 $[0,2]$，不能由分子 $2j-1$ 的取值范围去猜。系数 $\frac{1}{n^{2}}$ 与 $\Delta x\,\Delta y=\frac{2}{n^{2}}$ 相差因子 $\frac12$，漏掉这个因子就会错选 (B)。
+
+### 5.6 例 6：动态区域 + 等价无穷小
+
+> [!example] **例 6**
+> 
+>
+> 设区域 $D=\{(x,y)\mid x^2+4y^2\leq t^2\}$（$t>0$），则
+> $$\lim_{t\to0^+}\frac{\displaystyle\iint_De^{-x^2}\cos 2y\,\mathrm{d}\sigma}{1-e^{-\frac{t^2}{4}}}=(\quad)$$
+>
+> (A) $\pi$　(B) $2\pi$　(C) $\dfrac{\pi}{2}$　(D) $4\pi$
+
+**解**：应选 **(B)**。
+
+**第一步：写出区域的面积。**
+
+$D$ 即 $\dfrac{x^2}{t^2}+\dfrac{y^2}{(t/2)^2}\leq1$，是半轴为 $a=t$、$b=\dfrac t2$ 的椭圆（长轴在 $x$ 方向），故
+$$|D|=\pi ab=\pi\cdot t\cdot\frac t2=\frac{\pi t^2}{2}.$$
+
+**第二步：对分子用二重积分中值定理。**
+
+被积函数 $f(x,y)=e^{-x^2}\cos 2y$ 在 $D$ 上连续，由中值定理，存在 $(\xi,\eta)\in D$ 使
+$$\iint_De^{-x^2}\cos 2y\,\mathrm{d}\sigma=f(\xi,\eta)\,|D|=\frac{\pi t^2}{2}\,e^{-\xi^2}\cos 2\eta .$$
+
+**第三步：$t\to0^+$ 时中值点被挤向原点。**
+
+$t\to0^+$ 时 $D$ 收缩为点 $(0,0)$，直径也趋于 $0$，故 $(\xi,\eta)\to(0,0)$。由 $f$ 在原点连续，
+$$e^{-\xi^2}\cos 2\eta\longrightarrow e^{0}\cos 0=1 .$$
+
+**第四步：分母用等价无穷小。**
+
+$t\to0^+$ 时 $\dfrac{t^2}{4}\to0$，故
+$$1-e^{-\frac{t^2}{4}}\sim\frac{t^2}{4}.$$
+
+**第五步：两边的量级相消，极限只剩函数值。**
+
+$$\lim_{t\to0^+}\frac{\dfrac{\pi t^2}{2}\,e^{-\xi^2}\cos 2\eta}{\dfrac{t^2}{4}}
+=2\pi\lim_{t\to0^+}e^{-\xi^2}\cos 2\eta=2\pi\cdot1=2\pi .$$
+
+$$\boxed{2\pi}$$
+
+$\square$
+
+> [!tip]
+> 
+> 分子&quot;算不出来&quot;，也不必算——只需它的**主部**。中值定理把 $\iint_Df\,\mathrm{d}\sigma$ 化为 $f(\xi,\eta)\cdot|D|$，于是分子的阶由椭圆面积 $|D|=\frac{\pi t^2}{2}$ 决定，与分母的 $\frac{t^2}{4}$ 同阶，$t^2$ 相消后剩下的 $f(\xi,\eta)$ 由连续性收到 $f(0,0)$。区域缩为一点 $\Longrightarrow$ 中值点缩为同一点。
+
+### 5.7 例 7：极坐标化 + 等价无穷小
+
+> [!example] **例 7**
+> 
+>
+> 设 $f(x)$ 连续，且 $\displaystyle\lim_{x\to0}\frac{f(x)}{x}=\pi$，区域 $D=\{x^2+y^2\leq a^2,\ a>0\}$，则
+> $$\lim_{a\to0^+}\frac{\displaystyle\iint_D f\bigl(a-\sqrt{x^2+y^2}\bigr)\,\mathrm{d}x\,\mathrm{d}y}{\displaystyle a\iint_D \cos(x+y^2)\,\mathrm{d}x\,\mathrm{d}y}=(\quad)$$
+
+**解**：应填 $\dfrac{\pi}{3}$。
+
+由 $\lim_{x\to0}\dfrac{f(x)}{x}=\pi$ 与 $f$ 连续得 $f(0)=0$，且
+$$f(x)=\pi x+x\,\varepsilon(x),\qquad \varepsilon(x)\to0\ (x\to0^+). \tag{1}$$
+
+**第一步：分母用中值定理。**
+
+$\cos(x+y^2)$ 在 $D$ 上连续，$D$ 是半径为 $a$、面积为 $\pi a^2$ 的圆盘。由中值定理，存在 $(\xi,\eta)\in D$ 使
+$$\iint_D\cos(x+y^2)\,\mathrm{d}x\,\mathrm{d}y=\cos(\xi+\eta^2)\cdot\pi a^2 .$$
+当 $a\to0^+$ 时 $|\xi+\eta^2|\leq a+a^2\to0$，故 $\cos(\xi+\eta^2)\to1$，于是
+$$a\iint_D\cos(x+y^2)\,\mathrm{d}x\,\mathrm{d}y=\pi a^3\,(1+o(1)). \tag{2}$$
+
+**第二步：分子换极坐标。**
+
+分子的被积函数只含 $\rho=\sqrt{x^2+y^2}$，用极坐标
+$$\iint_D f\bigl(a-\sqrt{x^2+y^2}\bigr)\,\mathrm{d}x\,\mathrm{d}y
+=\int_0^{2\pi}\!\!\mathrm{d}\theta\int_0^a f(a-\rho)\rho\,\mathrm{d}\rho
+=2\pi\int_0^a f(a-\rho)\rho\,\mathrm{d}\rho .$$
+
+再令 $u=a-\rho$（$\rho=a-u$，$\mathrm{d}\rho=-\mathrm{d}u$，注意上下限互换），化为
+$$=2\pi\int_0^a f(u)(a-u)\,\mathrm{d}u . \tag{3}$$
+这一步的作用是：把&quot;被积函数中含参数 $a$&quot;换成&quot;积分限含 $a$&quot;。
+
+**第三步：用 (1) 提取主部。**
+
+把 $f(u)=\pi u+u\,\varepsilon(u)$ 代入 (3)：
+$$\int_0^a f(u)(a-u)\,\mathrm{d}u
+=\pi\int_0^a u(a-u)\,\mathrm{d}u+\int_0^a u\,\varepsilon(u)(a-u)\,\mathrm{d}u .$$
+
+前一项是初等积分：
+$$\int_0^a u(a-u)\,\mathrm{d}u=a\cdot\frac{a^2}{2}-\frac{a^3}{3}=\frac{a^3}{6}.$$
+
+后一项是 $o(a^3)$：设 $\sigma(a)=\sup_{0&lt;u\leq a}|\varepsilon(u)|$，则 $a\to0^+$ 时 $\sigma(a)\to0$，而 $u(a-u)\leq\dfrac{a^2}{4}$，故
+$$\Bigl|\int_0^a u\,\varepsilon(u)(a-u)\,\mathrm{d}u\Bigr|\leq\sigma(a)\int_0^a u(a-u)\,\mathrm{d}u=\sigma(a)\cdot\frac{a^3}{6}=o(a^3).$$
+
+于是分子
+$$\iint_D f\bigl(a-\sqrt{x^2+y^2}\bigr)\,\mathrm{d}x\,\mathrm{d}y
+=2\pi\Bigl(\pi\cdot\frac{a^3}{6}+o(a^3)\Bigr)=\frac{\pi^2a^3}{3}+o(a^3). \tag{4}$$
+
+**第四步：作比取极限。**
+
+由 (2)、(4)，
+$$\lim_{a\to0^+}\frac{\dfrac{\pi^2a^3}{3}+o(a^3)}{\pi a^3(1+o(1))}=\frac{\pi^2/3}{\pi}=\frac{\pi}{3}.$$
+
+$$\boxed{\frac{\pi}{3}}$$
+
+$\square$
+
+> [!tip]
+> 
+> 分子与分母都是 $a^3$ 阶，$a^3$ 相消后剩下的常数之比才是答案。分母可直接用中值定理（$\cos$ 在原点取值为 $1$）；分子**不能**只用中值定理：它给出 $f(a-r_0)\cdot\pi a^2$，而中值点 $r_0\in[0,a]$ 未知，$a-r_0$ 的取值不定，结果无法确定。分子必须先用极坐标把二重积分降为一元积分，再用 $f(x)\sim\pi x$ 算主部——注意被积函数在 $\rho=a$ 处取到 $f(0)=0$，这正是分子为 $a^3$ 阶而非 $a^2$ 阶的原因。
+
+---
+
+## 习题
+
+> [!question] **题目 1**
+> 
+> $\displaystyle\lim_{n\to\infty}\sum_{i=1}^{n}\sum_{j=1}^{n}\frac{n}{(n+i)(n^2+j^2)}=(\quad)$
+> (A) $\int_0^1dx\int_0^x\frac{1}{(1+x)(1+y^2)}dy$　(B) $\int_0^1dx\int_0^x\frac{1}{(1+x)(1+y)}dy$
+> (C) $\int_0^1dx\int_0^1\frac{1}{(1+x)(1+y)}dy$　(D) $\int_0^1dx\int_0^1\frac{1}{(1+x)(1+y^2)}dy$
+
+> [!tip]- **解析**
+> 
+> 把和式看成黎曼和。令 $x=\dfrac{i}{n}$、$y=\dfrac{j}{n}$，则
+> $$\frac{n}{(n+i)(n^2+j^2)}=\frac{1}{n^2}\cdot\frac{1}{\bigl(1+\frac{i}{n}\bigr)\bigl(1+\frac{j^2}{n^2}\bigr)}.$$
+> 而 $\dfrac{1}{n^2}\sum_{i=1}^n\sum_{j=1}^n f(x_i,y_j)\to\int_0^1dx\int_0^1f(x,y)dy$，且 $i,j$ 均从 $1$ 到 $n$（$x,y\to[0,1]$），故极限为 $\int_0^1dx\int_0^1\frac{1}{(1+x)(1+y^2)}dy$。
+
+> [!success]- **答案**
+> 
+> 选 **(D)**。
+
+> [!question] **题目 2**
+> 
+> 设区域 $D$ 由曲线 $y=\sin x$ 与直线 $x=\pm\dfrac{\pi}{2}$、$y=1$ 围成，则 $\iint_D(xy^5-1)\,dx\,dy=$____。
+
+> [!tip]- **解析**
+> 
+> $\iint_D(xy^5-1)=\iint_D xy^5-\iint_D 1$。其中
+> $$\iint_D xy^5=\int_{-\pi/2}^{\pi/2}x\,dx\int_{\sin x}^{1}y^5dy=\int_{-\pi/2}^{\pi/2}\frac{x(1-\sin^6x)}{6}dx=0,$$
+> 因被积函数 $x(1-\sin^6x)$ 关于 $x$ 为**奇**、区间 $[-\frac{\pi}{2},\frac{\pi}{2}]$ 对称。而 $\iint_D1=\int_{-\pi/2}^{\pi/2}(1-\sin x)dx=\pi$，故原式 $=-\pi$。
+
+> [!success]- **答案**
+> 
+> $\boxed{-\pi}$
+
+> [!question] **题目 3**
+> 
+> 计算 $\iint_D e^{\max\{x^2,y^2\}}dx\,dy$，其中 $D=\{(x,y)\mid0\le x\le1,\ 0\le y\le1\}$。
+
+> [!tip]- **解析**
+> 
+> $D$ 关于 $y=x$ 对称，且 $\max\{x^2,y^2\}$ 在 $x\ge y$ 上取 $x^2$。由对称性两半相等：
+> $$\iint_D e^{\max\{x^2,y^2\}}=2\iint_{x\ge y}e^{x^2}=2\int_0^1dx\int_0^xe^{x^2}dy=2\int_0^1xe^{x^2}dx=e-1.$$
+
+> [!success]- **答案**
+> 
+> $\boxed{e-1}$
+
+> [!question] **题目 4**
+> 
+> (1) 设积分区域 $D$ 能使 $\iint_D(1-2x^2-y^2)d\sigma$ 达到最大，求该区域 $D$；
+> (2) 求该二重积分的最大值。
+
+> [!tip]- **解析**
+> 
+> (1) 被积函数在 $1-2x^2-y^2\ge0$ 即 **$D:2x^2+y^2\le1$**（椭圆）上非负；在椭圆外 $1-2x^2-y^2\le0$，把这些点并入积分区域只会使积分变小，故取此椭圆区域时积分最大。
+> (2) 令 $u=\sqrt2x$，$v=y$，则 $x=\dfrac{u}{\sqrt2}$，$y=v$，雅可比行列式
+> $$\frac{\partial(x,y)}{\partial(u,v)}=\begin{vmatrix}\dfrac{1}{\sqrt2}&amp;0\\[4pt]0&amp;1\end{vmatrix}=\frac{1}{\sqrt2},$$
+> 故 $dx\,dy=\dfrac{1}{\sqrt2}du\,dv$。区域与函数同步替换：$2x^2+y^2\le1\Longleftrightarrow u^2+v^2\le1$，且 $1-2x^2-y^2=1-u^2-v^2=\bigl(1-u^2\bigr)-v^2$，于是
+> $$\iint_D(1-2x^2-y^2)d\sigma=\frac{1}{\sqrt2}\iint_{u^2+v^2\le1}(1-u^2-v^2)du\,dv.$$
+> 右端的积分区域是单位圆（极坐标下 $\theta\in[0,2\pi]$，$\rho\in[0,1]$），且 $du\,dv=\rho\,d\rho\,d\theta$：
+> $$\iint_{u^2+v^2\le1}(1-u^2-v^2)du\,dv=\int_0^{2\pi}d\theta\int_0^1(1-\rho^2)\rho\,d\rho=2\pi\int_0^1(\rho-\rho^3)d\rho=2\pi\Bigl[\frac{\rho^2}{2}-\frac{\rho^4}{4}\Bigr]_0^1=2\pi\Bigl(\frac12-\frac14\Bigr)=\frac{\pi}{2}.$$
+> 故最大值为
+> $$\frac{1}{\sqrt2}\cdot\frac{\pi}{2}=\frac{\pi}{2\sqrt2}.$$
+
+> [!success]- **答案**
+> 
+> (1) $D:2x^2+y^2\le1$；(2) $\boxed{\dfrac{\pi}{2\sqrt2}}$
+
+---
+
+## 关联知识
+
+- [[2.二重积分的计算]] — 二重积分计算（X/Y 型、交换积分次序、极坐标、换元法）
+- [[1.多元函数的概念与性质]] — 多元函数微分学是重积分的前置基础
+- [[二重积分]] — 二重积分综合题（题型练习）
+- [[二重积分习题1]] — 二重积分基础计算练习
+- [[二重积分习题2]] — 二重积分计算与反常积分练习
+- [[二重积分证明题]] — 二重积分不等式与证明
+- [[三重积分]] — 三重积分（重积分的推广）</span></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>关系图谱</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-78" aria-expanded="true"><h3>目录</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#二重积分的概念与性质" data-for="二重积分的概念与性质">二重积分的概念与性质</a></li><li class="depth-1"><a href="#一二重积分的概念" data-for="一二重积分的概念">一、二重积分的概念</a></li><li class="depth-2"><a href="#11-二重积分的定义" data-for="11-二重积分的定义">1.1 二重积分的定义</a></li><li class="depth-2"><a href="#12-几何意义曲顶柱体体积" data-for="12-几何意义曲顶柱体体积">1.2 几何意义（曲顶柱体体积）</a></li><li class="depth-1"><a href="#二二重积分的性质" data-for="二二重积分的性质">二、二重积分的性质</a></li><li class="depth-1"><a href="#三普通对称性" data-for="三普通对称性">三、普通对称性</a></li><li class="depth-2"><a href="#31-普通对称性" data-for="31-普通对称性">3.1 普通对称性</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>反向链接</h3><ul id="list-2" class="overflow"><li><a href="../../../../笔记/math/高等数学/第11章：二重积分/2.二重积分的计算" class="internal">2.二重积分的计算</a></li><li><a href="../../../../笔记/math/高等数学/第11章：二重积分/3.古鲁金第二定理与形心应用" class="internal">3.古鲁金第二定理与形心应用</a></li><li><a href="../../../../笔记/math/高等数学/第11章：二重积分/二重积分" class="internal">二重积分综合题</a></li><li><a href="../../../../笔记/math/高等数学/第11章：二重积分/二重积分习题1" class="internal">二重积分习题 1</a></li><li><a href="../../../../笔记/math/高等数学/第11章：二重积分/二重积分习题2" class="internal">二重积分习题 2</a></li><li><a href="../../../../笔记/math/高等数学/第11章：二重积分/二重积分证明题" class="internal">二重积分证明题</a></li><li><a href="../../../../笔记/math/高等数学/第14章：三重积分/14.1-三重积分的概念与计算" class="internal">14.1 三重积分的概念与计算</a></li><li><a href="../../../../笔记/math/高等数学/第14章：三重积分/14.2-柱面坐标积分" class="internal">14.2 柱面坐标积分</a></li><li><a href="../../../../笔记/math/高等数学/第14章：三重积分/14.3-球面坐标积分" class="internal">14.3 球面坐标积分</a></li><li><a href="../../../../笔记/math/高等数学/第15章：曲线积分/15.3-格林公式" class="internal">15.3 格林公式</a></li><li><a href="../../../../索引" class="internal">索引</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="https://github.com/jackyzha0/quartz">GitHub</a></li><li><a href="https://discord.gg/cRFFHYye7t">Discord Community</a></li></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module">function f(i,e){if(!i)return;function r(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function t(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}i?.addEventListener("click",r),window.addCleanup(()=>i?.removeEventListener("click",r)),document.addEventListener("keydown",t),window.addCleanup(()=>document.removeEventListener("keydown",t))}function y(i){for(;i.firstChild;)i.removeChild(i.firstChild)}var h=class{constructor(e,r){this.container=e;this.content=r;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),r=this.onMouseMove.bind(this),t=this.onMouseUp.bind(this),o=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",r),document.addEventListener("mouseup",t),window.addEventListener("resize",o),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",r),()=>document.removeEventListener("mouseup",t),()=>window.removeEventListener("resize",o))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let r=this.createButton("+",()=>this.zoom(.1)),t=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(t),e.appendChild(o),e.appendChild(r),this.container.appendChild(e)}createButton(e,r){let t=document.createElement("button");return t.textContent=e,t.className="mermaid-control-button",t.addEventListener("click",r),window.addCleanup(()=>t.removeEventListener("click",r)),t}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}zoom(e){let r=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),t=this.content.getBoundingClientRect(),o=t.width/2,n=t.height/2,c=r-this.scale;this.currentPan.x-=o*c,this.currentPan.y-=n*c,this.scale=r,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){this.scale=1;let e=this.content.querySelector("svg");this.currentPan={x:e.getBoundingClientRect().width/2,y:e.getBoundingClientRect().height/2},this.updateTransform()}},C=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],E;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;E||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let r=E.default,t=new WeakMap;for(let n of e)t.set(n,n.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let a=t.get(s);a&&(s.innerHTML=a)}let n=C.reduce((s,a)=>(s[a]=window.getComputedStyle(document.documentElement).getPropertyValue(a),s),{}),c=document.documentElement.getAttribute("saved-theme")==="dark";r.initialize({startOnLoad:!1,securityLevel:"loose",theme:c?"dark":"base",themeVariables:{fontFamily:n["--codeFont"],primaryColor:n["--light"],primaryTextColor:n["--darkgray"],primaryBorderColor:n["--tertiary"],lineColor:n["--darkgray"],secondaryColor:n["--secondary"],tertiaryColor:n["--tertiary"],clusterBkg:n["--light"],edgeLabelBackground:n["--highlight"]}}),await r.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let n=0;n<e.length;n++){let v=function(){let g=l.querySelector("#mermaid-space"),m=l.querySelector(".mermaid-content");if(!m)return;y(m);let w=c.querySelector("svg").cloneNode(!0);m.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new h(g,m)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},c=e[n],s=c.parentElement,a=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(a),L=a.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),f(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript"></script><script src="../../../../postscript.js" type="module"></script></html>

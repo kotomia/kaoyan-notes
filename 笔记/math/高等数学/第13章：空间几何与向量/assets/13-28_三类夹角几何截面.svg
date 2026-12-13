@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" role="img" aria-labelledby="title desc">
+  <title id="title">两直线、直线与平面、两平面的夹角</title>
+  <desc id="desc">左：两条方向向量形成夹角。中：在垂直截面内，直线和平面的夹角与直线和法向量夹角互余。右：两平面在垂直交线的截面内表现为两条相交迹线，两法向量的锐角等于两平面的锐二面角。</desc>
+  <defs>
+    <marker id="blue-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#2563eb"/></marker>
+    <marker id="teal-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#0d9488"/></marker>
+    <style>
+      .card { fill:#f8fafc; stroke:#d8e2ed; stroke-width:2; }
+      .heading { fill:#17324d; font:600 20px "Microsoft YaHei",Arial,sans-serif; }
+      .caption { fill:#52657a; font:15px "Microsoft YaHei",Arial,sans-serif; }
+      .label { fill:#17324d; font:italic 21px Georgia,serif; }
+      .angle { fill:#d65a47; font:italic 22px Georgia,serif; }
+      .blue { fill:none; stroke:#2563eb; stroke-width:4; stroke-linecap:round; }
+      .teal { fill:none; stroke:#0d9488; stroke-width:4; stroke-linecap:round; }
+      .axis { fill:none; stroke:#94a3b8; stroke-width:2; stroke-dasharray:6 5; }
+      .arc { fill:none; stroke:#d65a47; stroke-width:3; }
+    </style>
+  </defs>
+
+  <rect class="card" x="20" y="28" width="360" height="354" rx="14"/>
+  <rect class="card" x="420" y="28" width="360" height="354" rx="14"/>
+  <rect class="card" x="820" y="28" width="360" height="354" rx="14"/>
+
+  <text class="heading" x="200" y="66" text-anchor="middle">两直线</text>
+  <text class="caption" x="200" y="92" text-anchor="middle">比较方向向量的锐角</text>
+  <path class="blue" d="M95 285 H330" marker-end="url(#blue-arrow)"/>
+  <path class="teal" d="M95 285 L280 125" marker-end="url(#teal-arrow)"/>
+  <path class="arc" d="M150 285 A55 55 0 0 0 137 249"/>
+  <circle cx="95" cy="285" r="5" fill="#17324d"/>
+  <text class="label" x="318" y="316">s₁</text>
+  <text class="label" x="281" y="121">s₂</text>
+  <text class="angle" x="159" y="263">θ</text>
+  <text class="caption" x="200" y="348" text-anchor="middle">方向可平移到同一点比较</text>
+
+  <text class="heading" x="600" y="66" text-anchor="middle">直线与平面</text>
+  <text class="caption" x="600" y="92" text-anchor="middle">含直线与平面法向量的截面</text>
+  <path class="teal" d="M457 285 H738"/>
+  <path class="teal" d="M485 285 V120" marker-end="url(#teal-arrow)"/>
+  <path class="blue" d="M485 285 L690 165" marker-end="url(#blue-arrow)"/>
+  <path class="axis" d="M690 165 V285"/>
+  <path class="arc" d="M540 285 A55 55 0 0 0 532 257"/>
+  <path class="arc" d="M485 211 A74 74 0 0 1 549 248"/>
+  <circle cx="485" cy="285" r="5" fill="#17324d"/>
+  <text class="label" x="492" y="121">N</text>
+  <text class="label" x="695" y="165">s</text>
+  <text class="angle" x="547" y="269">θ</text>
+  <text class="angle" x="515" y="219">φ</text>
+  <text class="caption" x="600" y="348" text-anchor="middle">线面角 θ 与法向夹角 φ 互余</text>
+
+  <text class="heading" x="1000" y="66" text-anchor="middle">两平面</text>
+  <text class="caption" x="1000" y="92" text-anchor="middle">取垂直于两平面交线的截面</text>
+  <path class="blue" d="M848 285 H1160"/>
+  <path class="teal" d="M850 355 L1125 160"/>
+  <path class="blue" d="M950 285 V128" marker-end="url(#blue-arrow)"/>
+  <path class="teal" d="M950 285 L857 154" marker-end="url(#teal-arrow)"/>
+  <path class="arc" d="M950 228 A57 57 0 0 0 917 239"/>
+  <circle cx="950" cy="285" r="5" fill="#17324d"/>
+  <text class="label" x="960" y="125">n₁</text>
+  <text class="label" x="833" y="148">n₂</text>
+  <text class="angle" x="904" y="215">θ</text>
+  <text class="caption" x="1000" y="348" text-anchor="middle">两条迹线及其法向量形成同一锐角</text>
+</svg>

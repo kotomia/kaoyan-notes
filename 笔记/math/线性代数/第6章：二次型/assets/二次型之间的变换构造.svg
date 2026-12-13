@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">两个二次型之间的变换构造</title>
+  <desc id="desc">正交变换通过共同的特征值对角阵构造，一般可逆变换通过共同的惯性规范阵构造。</desc>
+  <defs>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowOrange" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#ea580c"/>
+    </marker>
+    <style>
+      .title{font:700 31px "Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#172033}
+      .section{font:700 23px "Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#172033}
+      .nodeTitle{font:700 21px "Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#172033}
+      .math{font:600 19px Consolas,"Times New Roman",serif;fill:#172033}
+      .small{font:500 17px "Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#475569}
+      .formula{font:700 20px Consolas,"Times New Roman",serif;fill:#172033}
+      .aNode{fill:#eff6ff;stroke:#2563eb;stroke-width:3}
+      .bNode{fill:#f5f3ff;stroke:#7c3aed;stroke-width:3}
+      .middleBlue{fill:#ecfeff;stroke:#0891b2;stroke-width:3}
+      .middleOrange{fill:#fff7ed;stroke:#ea580c;stroke-width:3}
+      .panelBlue{fill:#f8fbff;stroke:#bfdbfe;stroke-width:2}
+      .panelOrange{fill:#fffbf5;stroke:#fed7aa;stroke-width:2}
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" rx="24" fill="#ffffff"/>
+  <text x="600" y="48" text-anchor="middle" class="title">两个二次型之间的变换：先化到同一中间形</text>
+
+  <rect x="35" y="78" width="1130" height="270" rx="20" class="panelBlue"/>
+  <text x="65" y="116" class="section">正交变换</text>
+  <text x="1125" y="116" text-anchor="end" class="small">存在条件：A、B 的特征值完全相同</text>
+
+  <rect x="90" y="154" width="245" height="112" rx="16" class="aNode"/>
+  <text x="212" y="191" text-anchor="middle" class="nodeTitle">原二次型</text>
+  <text x="212" y="229" text-anchor="middle" class="math">f(x) = x^T A x</text>
+
+  <rect x="478" y="154" width="245" height="112" rx="16" class="middleBlue"/>
+  <text x="600" y="191" text-anchor="middle" class="nodeTitle">共同特征值阵</text>
+  <text x="600" y="229" text-anchor="middle" class="math">Lambda = diag(lambda_i)</text>
+
+  <rect x="865" y="154" width="245" height="112" rx="16" class="bNode"/>
+  <text x="987" y="191" text-anchor="middle" class="nodeTitle">目标二次型</text>
+  <text x="987" y="229" text-anchor="middle" class="math">g(y) = y^T B y</text>
+
+  <line x1="337" y1="210" x2="474" y2="210" stroke="#2563eb" stroke-width="4" marker-end="url(#arrowBlue)"/>
+  <line x1="863" y1="210" x2="727" y2="210" stroke="#2563eb" stroke-width="4" marker-end="url(#arrowBlue)"/>
+  <text x="405" y="187" text-anchor="middle" class="small">Q_A^T A Q_A</text>
+  <text x="795" y="187" text-anchor="middle" class="small">Q_B^T B Q_B</text>
+  <text x="600" y="309" text-anchor="middle" class="formula">Q = Q_A Q_B^T;  Q^T A Q = B</text>
+
+  <rect x="35" y="372" width="1130" height="300" rx="20" class="panelOrange"/>
+  <text x="65" y="410" class="section">一般可逆变换</text>
+  <text x="1125" y="410" text-anchor="end" class="small">存在条件：A、B 的正负惯性指数相同</text>
+
+  <rect x="90" y="450" width="245" height="112" rx="16" class="aNode"/>
+  <text x="212" y="487" text-anchor="middle" class="nodeTitle">原二次型</text>
+  <text x="212" y="525" text-anchor="middle" class="math">f(x) = x^T A x</text>
+
+  <rect x="478" y="450" width="245" height="112" rx="16" class="middleOrange"/>
+  <text x="600" y="487" text-anchor="middle" class="nodeTitle">共同规范阵</text>
+  <text x="600" y="525" text-anchor="middle" class="math">J = diag(I_p, -I_q, 0)</text>
+
+  <rect x="865" y="450" width="245" height="112" rx="16" class="bNode"/>
+  <text x="987" y="487" text-anchor="middle" class="nodeTitle">目标二次型</text>
+  <text x="987" y="525" text-anchor="middle" class="math">g(y) = y^T B y</text>
+
+  <line x1="337" y1="506" x2="474" y2="506" stroke="#ea580c" stroke-width="4" marker-end="url(#arrowOrange)"/>
+  <line x1="863" y1="506" x2="727" y2="506" stroke="#ea580c" stroke-width="4" marker-end="url(#arrowOrange)"/>
+  <text x="405" y="483" text-anchor="middle" class="small">P_A^T A P_A</text>
+  <text x="795" y="483" text-anchor="middle" class="small">P_B^T B P_B</text>
+  <text x="600" y="607" text-anchor="middle" class="formula">P = P_A P_B^{-1};  P^T A P = B</text>
+  <text x="600" y="646" text-anchor="middle" class="small">正交变换保留全部特征值；一般可逆变换只保留惯性指数</text>
+</svg>

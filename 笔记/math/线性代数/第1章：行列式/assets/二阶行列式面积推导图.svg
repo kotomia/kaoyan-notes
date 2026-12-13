@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="900" viewBox="0 0 1500 900">
+  <defs>
+    <filter id="shadow" x="-10%" y="-15%" width="120%" height="140%"><feDropShadow dx="0" dy="7" stdDeviation="9" flood-color="#173b5e" flood-opacity="0.10"/></filter>
+    <marker id="axis" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0L12 6L0 12Z" fill="#7890a2"/></marker>
+    <marker id="gold" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M0 0L15 7.5L0 15Z" fill="#d89420"/></marker>
+    <marker id="blue" markerUnits="userSpaceOnUse" markerWidth="15" markerHeight="15" refX="13" refY="7.5" orient="auto"><path d="M0 0L15 7.5L0 15Z" fill="#3184bf"/></marker>
+  </defs>
+  <style>
+    text{font-family:"Microsoft YaHei","Noto Sans CJK SC","Segoe UI",sans-serif;fill:#173a59}.title{font-size:39px;font-weight:700}.subtitle{font-size:22px;fill:#658096}.head{font-size:27px;font-weight:700}.body{font-size:21px;fill:#5d778b}.math{font-family:"Cambria Math","Times New Roman",serif;font-size:25px;font-style:italic}.sub{font-size:16px;font-style:normal}.point{font-size:25px;font-weight:700}.axisline{stroke:#7890a2;stroke-width:2.5}.grid{stroke:#e0eaf1;stroke-width:1.3}.projection{stroke:#9db1c0;stroke-width:2;stroke-dasharray:8 7}.parallel{stroke:#527b98;stroke-width:3;stroke-dasharray:10 8}.r1{stroke:#d89420;stroke-width:7}.r2{stroke:#3184bf;stroke-width:7}.card{fill:#fff;stroke:#d5e3ed;stroke-width:2}
+  </style>
+  <rect width="1500" height="900" fill="#f5f9fc"/>
+  <text x="70" y="65" class="title">二阶行列式的几何构造</text>
+  <text x="70" y="105" class="subtitle">把矩阵的两行看成从原点出发的向量，再用平行线补成平行四边形 OABC。</text>
+  <rect x="65" y="145" width="1370" height="680" rx="24" class="card" filter="url(#shadow)"/>
+
+  <g>
+    <path d="M180 735H1320" class="axisline" marker-end="url(#axis)"/>
+    <path d="M230 790V195" class="axisline" marker-end="url(#axis)"/>
+    <path d="M360 210V760M490 210V760M620 210V760M750 210V760M880 210V760M1010 210V760M1140 210V760" class="grid"/>
+    <path d="M200 620H1280M200 505H1280M200 390H1280M200 275H1280" class="grid"/>
+    <text x="1307" y="772" class="body">x</text><text x="194" y="207" class="body">y</text>
+
+    <!-- 坐标点 -->
+    <path d="M850 565V735M230 565H850" class="projection"/>
+    <path d="M490 335V735M230 335H490" class="projection"/>
+    <text x="834" y="770" class="math">a<tspan class="sub" baseline-shift="sub">11</tspan></text>
+    <text x="472" y="770" class="math">a<tspan class="sub" baseline-shift="sub">21</tspan></text>
+    <text x="174" y="574" class="math">a<tspan class="sub" baseline-shift="sub">12</tspan></text>
+    <text x="174" y="344" class="math">a<tspan class="sub" baseline-shift="sub">22</tspan></text>
+
+    <!-- 平行四边形 -->
+    <path d="M230 735L850 565L1110 165L490 335Z" fill="#dff1fb" fill-opacity=".62" stroke="#5d93b7" stroke-width="3"/>
+    <path d="M490 335L1110 165M850 565L1110 165" class="parallel"/>
+    <path d="M230 735L850 565" class="r1" marker-end="url(#gold)"/>
+    <path d="M230 735L490 335" class="r2" marker-end="url(#blue)"/>
+
+    <!-- 点与坐标 -->
+    <circle cx="230" cy="735" r="7" fill="#173a59"/><circle cx="850" cy="565" r="7" fill="#d89420"/><circle cx="490" cy="335" r="7" fill="#3184bf"/><circle cx="1110" cy="165" r="7" fill="#173a59"/>
+    <text x="198" y="770" class="point">O</text>
+    <text x="866" y="558" class="point">A</text><text x="900" y="558" class="math">(a<tspan class="sub" baseline-shift="sub">11</tspan>, a<tspan class="sub" baseline-shift="sub">12</tspan>)</text>
+    <text x="452" y="317" class="point">C</text><text x="510" y="315" class="math">(a<tspan class="sub" baseline-shift="sub">21</tspan>, a<tspan class="sub" baseline-shift="sub">22</tspan>)</text>
+    <text x="1125" y="158" class="point">B</text><text x="1160" y="158" class="math">= A + C</text>
+
+    <!-- 角度 -->
+    <path d="M325 735A95 95 0 0 0 322 710" fill="none" stroke="#d89420" stroke-width="4"/>
+    <path d="M360 735A130 130 0 0 0 301 626" fill="none" stroke="#3184bf" stroke-width="4"/>
+    <text x="334" y="714" class="math" fill="#b7760b">α</text>
+    <text x="310" y="654" class="math" fill="#236fa9">β</text>
+
+    <!-- 向量标签 -->
+    <rect x="570" y="606" width="330" height="78" rx="16" fill="#fff8e8" stroke="#e4bc65" stroke-width="2"/>
+    <text x="603" y="636" class="head" fill="#b7760b">第一行向量</text>
+    <text x="603" y="669" class="math">α<tspan class="sub" baseline-shift="sub">1</tspan><tspan baseline-shift="baseline"> = (a</tspan><tspan class="sub" baseline-shift="sub">11</tspan><tspan baseline-shift="baseline">, a</tspan><tspan class="sub" baseline-shift="sub">12</tspan><tspan baseline-shift="baseline">)</tspan></text>
+    <rect x="305" y="404" width="335" height="78" rx="16" fill="#eef7fd" stroke="#8bbbe0" stroke-width="2"/>
+    <text x="337" y="434" class="head" fill="#236fa9">第二行向量</text>
+    <text x="337" y="467" class="math">α<tspan class="sub" baseline-shift="sub">2</tspan><tspan baseline-shift="baseline"> = (a</tspan><tspan class="sub" baseline-shift="sub">21</tspan><tspan baseline-shift="baseline">, a</tspan><tspan class="sub" baseline-shift="sub">22</tspan><tspan baseline-shift="baseline">)</tspan></text>
+  </g>
+
+  <rect x="315" y="842" width="870" height="38" rx="19" fill="#eef5fa"/>
+  <text x="410" y="869" class="body">平行四边形的有向面积由两条邻边的长度、夹角与方向共同决定</text>
+</svg>

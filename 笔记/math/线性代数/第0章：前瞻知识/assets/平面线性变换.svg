@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+  <rect width="1200" height="650" fill="#fbfdff"/>
+  <style>text{font-family:"Microsoft YaHei",sans-serif;fill:#17324d}.title{font-size:30px;font-weight:700}.label{font-size:20px}.axis{stroke:#5f7890;stroke-width:2}.shape{fill:#8ed0f6;fill-opacity:.55;stroke:#147bb7;stroke-width:3}.after{fill:#ffd976;fill-opacity:.6;stroke:#d48500;stroke-width:3}</style>
+  <text x="50" y="55" class="title">矩阵作用于单位正方形：对称、伸缩、剪切与旋转</text>
+  <g transform="translate(70 105)"><text x="90" y="0" class="label">关于 x 轴对称</text><line x1="20" y1="155" x2="240" y2="155" class="axis"/><line x1="80" y1="235" x2="80" y2="55" class="axis"/><polygon points="80,155 150,155 150,85 80,85" class="shape"/><polygon points="80,155 150,155 150,225 80,225" class="after"/><text x="30" y="275" class="label">diag(1, -1)</text></g>
+  <g transform="translate(355 105)"><text x="90" y="0" class="label">横向伸缩</text><line x1="20" y1="155" x2="250" y2="155" class="axis"/><line x1="65" y1="235" x2="65" y2="55" class="axis"/><polygon points="65,155 130,155 130,90 65,90" class="shape"/><polygon points="65,155 195,155 195,90 65,90" class="after"/><text x="45" y="275" class="label">diag(2, 1)</text></g>
+  <g transform="translate(640 105)"><text x="90" y="0" class="label">水平剪切</text><line x1="20" y1="155" x2="250" y2="155" class="axis"/><line x1="65" y1="235" x2="65" y2="55" class="axis"/><polygon points="65,155 130,155 130,90 65,90" class="shape"/><polygon points="65,155 130,155 65,90 0,90" class="after"/><text x="10" y="275" class="label">[1  -1; 0  1]</text></g>
+  <g transform="translate(925 105)"><text x="70" y="0" class="label">逆时针旋转</text><line x1="20" y1="155" x2="245" y2="155" class="axis"/><line x1="75" y1="235" x2="75" y2="55" class="axis"/><polygon points="75,155 140,155 140,90 75,90" class="shape"/><polygon points="75,155 131,123 99,67 43,99" class="after"/><path d="M170 105 A75 75 0 0 0 130 55" fill="none" stroke="#d48500" stroke-width="3"/><text x="35" y="275" class="label">R(theta)</text></g>
+  <line x1="50" y1="455" x2="1150" y2="455" stroke="#c6d8e8" stroke-width="2"/>
+  <text x="70" y="510" class="label">矩阵的第 1、2 列分别给出标准基向量 e1、e2 在变换后的像。</text>
+  <text x="70" y="560" class="label">将图形顶点按列排成 X，则变换后的顶点矩阵为 AX。</text>
+</svg>
