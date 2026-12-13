@@ -1,5 +1,8 @@
 # 考研数学一 · 政治 笔记库
 
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE)
+[![Notes](https://img.shields.io/badge/notes-232-4c8eda.svg)](索引.md)
+
 一套用 [Obsidian](https://obsidian.md) 写的考研笔记，开源给需要的人直接拿去用、拿去改。
 
 - **数学一**：高等数学 86 篇 · 线性代数 43 篇 · 概率论与数理统计 29 篇
